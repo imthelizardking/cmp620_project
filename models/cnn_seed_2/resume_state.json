@@ -1,5 +1,5 @@
 {
-  "num_timesteps": 546054,
+  "num_timesteps": 803334,
   "curriculum_level": 0.25,
   "curriculum_cooldown": 0
 }
