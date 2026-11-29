@@ -370,3 +370,156 @@ settling_time
 	all:	nan
 [EVAL] Seed 1 on 'severe' turbulence...
 Loading a model without an environment, this model cannot be trained until it has a valid environment.
+100/100 scenarios left
+99/100 scenarios left
+98/100 scenarios left
+97/100 scenarios left
+96/100 scenarios left
+95/100 scenarios left
+94/100 scenarios left
+93/100 scenarios left
+92/100 scenarios left
+91/100 scenarios left
+90/100 scenarios left
+89/100 scenarios left
+88/100 scenarios left
+87/100 scenarios left
+86/100 scenarios left
+85/100 scenarios left
+84/100 scenarios left
+83/100 scenarios left
+82/100 scenarios left
+81/100 scenarios left
+80/100 scenarios left
+79/100 scenarios left
+78/100 scenarios left
+77/100 scenarios left
+76/100 scenarios left
+75/100 scenarios left
+74/100 scenarios left
+73/100 scenarios left
+72/100 scenarios left
+71/100 scenarios left
+70/100 scenarios left
+69/100 scenarios left
+68/100 scenarios left
+67/100 scenarios left
+66/100 scenarios left
+65/100 scenarios left
+64/100 scenarios left
+63/100 scenarios left
+62/100 scenarios left
+61/100 scenarios left
+60/100 scenarios left
+59/100 scenarios left
+58/100 scenarios left
+57/100 scenarios left
+56/100 scenarios left
+55/100 scenarios left
+54/100 scenarios left
+53/100 scenarios left
+52/100 scenarios left
+51/100 scenarios left
+50/100 scenarios left
+49/100 scenarios left
+48/100 scenarios left
+47/100 scenarios left
+46/100 scenarios left
+45/100 scenarios left
+44/100 scenarios left
+43/100 scenarios left
+42/100 scenarios left
+41/100 scenarios left
+40/100 scenarios left
+39/100 scenarios left
+38/100 scenarios left
+37/100 scenarios left
+36/100 scenarios left
+35/100 scenarios left
+34/100 scenarios left
+33/100 scenarios left
+32/100 scenarios left
+31/100 scenarios left
+30/100 scenarios left
+29/100 scenarios left
+28/100 scenarios left
+27/100 scenarios left
+26/100 scenarios left
+25/100 scenarios left
+24/100 scenarios left
+23/100 scenarios left
+22/100 scenarios left
+21/100 scenarios left
+20/100 scenarios left
+19/100 scenarios left
+18/100 scenarios left
+17/100 scenarios left
+16/100 scenarios left
+15/100 scenarios left
+14/100 scenarios left
+13/100 scenarios left
+12/100 scenarios left
+11/100 scenarios left
+10/100 scenarios left
+9/100 scenarios left
+8/100 scenarios left
+7/100 scenarios left
+6/100 scenarios left
+5/100 scenarios left
+4/100 scenarios left
+3/100 scenarios left
+2/100 scenarios left
+1/100 scenarios left
+success
+	roll:	0.48
+	pitch:	0.02
+	Va:	0.47
+	all:	0.0
+control_variation
+	all:	nan
+rise_time
+	roll:	nan
+	pitch:	nan
+	Va:	nan
+overshoot
+	roll:	nan
+	pitch:	nan
+	Va:	nan
+settling_time
+	roll:	nan
+	pitch:	nan
+	Va:	nan
+	all:	nan
+[INFO] Seed 2 not completed yet; skipping.
+[INFO] Seed 3 not completed yet; skipping.
+[INFO] Seed 4 not completed yet; skipping.
+
+=== REPRODUCTION SUMMARY OVER 2 COMPLETED SEED(S): [0, 1] ===
+
+--- Turbulence: NONE ---
+  All-State Success (%): Paper=100.0 | RepoCNN=100.0 | Ours= 48.0 +/- 609.9
+  roll  -> Rise(s): Paper=0.265, Repo=0.253, Ours=1.159+/-nan | Settle(s): Paper=1.584, Repo=1.594, Ours=1.953+/-nan | OS(%): Paper= 21, Repo= 25, Ours=  9+/-nan
+  pitch -> Rise(s): Paper=0.661, Repo=0.614, Ours=0.549+/-nan | Settle(s): Paper=1.663, Repo=1.580, Ours=1.731+/-nan | OS(%): Paper= 31, Repo= 34, Ours= 22+/-nan
+  Va    -> Rise(s): Paper=0.825, Repo=0.803, Ours=0.620+/-nan | Settle(s): Paper=2.798, Repo=2.704, Ours=3.912+/-nan | OS(%): Paper= 24, Repo= 31, Ours= 75+/-nan
+  Control Var (s^-1)   : Paper=0.517 | RepoCNN=0.638 | Ours=4.214 +/- nan
+
+--- Turbulence: LIGHT ---
+  All-State Success (%): Paper=100.0 | RepoCNN=100.0 | Ours= 48.5 +/- 616.2
+  roll  -> Rise(s): Paper=0.210, Repo=0.201, Ours=1.104+/-nan | Settle(s): Paper=1.676, Repo=1.652, Ours=2.027+/-nan | OS(%): Paper= 33, Repo= 32, Ours= 10+/-nan
+  pitch -> Rise(s): Paper=0.773, Repo=0.657, Ours=0.621+/-nan | Settle(s): Paper=2.738, Repo=1.699, Ours=1.846+/-nan | OS(%): Paper= 28, Repo= 50, Ours= 23+/-nan
+  Va    -> Rise(s): Paper=0.744, Repo=0.654, Ours=0.737+/-nan | Settle(s): Paper=1.806, Repo=2.521, Ours=4.231+/-nan | OS(%): Paper= 36, Repo= 52, Ours=106+/-nan
+  Control Var (s^-1)   : Paper=0.748 | RepoCNN=0.779 | Ours=4.202 +/- nan
+
+--- Turbulence: MODERATE ---
+  All-State Success (%): Paper= 98.0 | RepoCNN=100.0 | Ours= 45.5 +/- 578.1
+  roll  -> Rise(s): Paper=0.192, Repo=0.185, Ours=0.838+/-nan | Settle(s): Paper=2.167, Repo=2.000, Ours=2.146+/-nan | OS(%): Paper= 54, Repo= 53, Ours= 21+/-nan
+  pitch -> Rise(s): Paper=1.474, Repo=0.861, Ours=0.741+/-nan | Settle(s): Paper=2.438, Repo=2.117, Ours=2.249+/-nan | OS(%): Paper= 74, Repo= 87, Ours= 33+/-nan
+  Va    -> Rise(s): Paper=0.934, Repo=0.557, Ours=0.487+/-nan | Settle(s): Paper=4.085, Repo=3.747, Ours=5.215+/-nan | OS(%): Paper= 54, Repo=105, Ours=129+/-nan
+  Control Var (s^-1)   : Paper=0.913 | RepoCNN=0.823 | Ours=4.065 +/- nan
+
+--- Turbulence: SEVERE ---
+  All-State Success (%): Paper= 92.0 | RepoCNN= 97.0 | Ours= 39.5 +/- 501.9
+  roll  -> Rise(s): Paper=0.166, Repo=0.148, Ours=0.803+/-nan | Settle(s): Paper=2.903, Repo=2.237, Ours=2.469+/-nan | OS(%): Paper=156, Repo= 90, Ours= 52+/-nan
+  pitch -> Rise(s): Paper=1.792, Repo=1.492, Ours=0.982+/-nan | Settle(s): Paper=7.049, Repo=2.449, Ours=2.723+/-nan | OS(%): Paper= 93, Repo=153, Ours= 44+/-nan
+  Va    -> Rise(s): Paper=1.585, Repo=0.350, Ours=0.466+/-nan | Settle(s): Paper=3.280, Repo=6.083, Ours=7.403+/-nan | OS(%): Paper=122, Repo=224, Ours=231+/-nan
+  Control Var (s^-1)   : Paper=1.083 | RepoCNN=0.886 | Ours=4.085 +/- nan
