@@ -1,0 +1,9 @@
+=== pyfly ===
+origin	https://github.com/eivindeb/pyfly (fetch)
+21f5b5c812330e1d5356d4b6b5fc774753839892
+=== fixed-wing-gym ===
+origin	https://github.com/eivindeb/fixed-wing-gym (fetch)
+877e4badf1e53be742027efa1717f05e9343af72
+=== stable-baselines ===
+origin	https://github.com/eivindeb/stable-baselines.git (fetch)
+ece376f62b0eaa3b58e90593b7db5fb9de3d82c5

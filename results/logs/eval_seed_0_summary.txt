@@ -1,0 +1,522 @@
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+100/100 scenarios left
+99/100 scenarios left
+98/100 scenarios left
+97/100 scenarios left
+96/100 scenarios left
+95/100 scenarios left
+94/100 scenarios left
+93/100 scenarios left
+92/100 scenarios left
+91/100 scenarios left
+90/100 scenarios left
+89/100 scenarios left
+88/100 scenarios left
+87/100 scenarios left
+86/100 scenarios left
+85/100 scenarios left
+84/100 scenarios left
+83/100 scenarios left
+82/100 scenarios left
+81/100 scenarios left
+80/100 scenarios left
+79/100 scenarios left
+78/100 scenarios left
+77/100 scenarios left
+76/100 scenarios left
+75/100 scenarios left
+74/100 scenarios left
+73/100 scenarios left
+72/100 scenarios left
+71/100 scenarios left
+70/100 scenarios left
+69/100 scenarios left
+68/100 scenarios left
+67/100 scenarios left
+66/100 scenarios left
+65/100 scenarios left
+64/100 scenarios left
+63/100 scenarios left
+62/100 scenarios left
+61/100 scenarios left
+60/100 scenarios left
+59/100 scenarios left
+58/100 scenarios left
+57/100 scenarios left
+56/100 scenarios left
+55/100 scenarios left
+54/100 scenarios left
+53/100 scenarios left
+52/100 scenarios left
+51/100 scenarios left
+50/100 scenarios left
+49/100 scenarios left
+48/100 scenarios left
+47/100 scenarios left
+46/100 scenarios left
+45/100 scenarios left
+44/100 scenarios left
+43/100 scenarios left
+42/100 scenarios left
+41/100 scenarios left
+40/100 scenarios left
+39/100 scenarios left
+38/100 scenarios left
+37/100 scenarios left
+36/100 scenarios left
+35/100 scenarios left
+34/100 scenarios left
+33/100 scenarios left
+32/100 scenarios left
+31/100 scenarios left
+30/100 scenarios left
+29/100 scenarios left
+28/100 scenarios left
+27/100 scenarios left
+26/100 scenarios left
+25/100 scenarios left
+24/100 scenarios left
+23/100 scenarios left
+22/100 scenarios left
+21/100 scenarios left
+20/100 scenarios left
+19/100 scenarios left
+18/100 scenarios left
+17/100 scenarios left
+16/100 scenarios left
+15/100 scenarios left
+14/100 scenarios left
+13/100 scenarios left
+12/100 scenarios left
+11/100 scenarios left
+10/100 scenarios left
+9/100 scenarios left
+8/100 scenarios left
+7/100 scenarios left
+6/100 scenarios left
+5/100 scenarios left
+4/100 scenarios left
+3/100 scenarios left
+2/100 scenarios left
+1/100 scenarios left
+success
+	roll:	1.0
+	pitch:	0.99
+	Va:	0.96
+	all:	0.96
+control_variation
+	all:	4.213574638405736
+rise_time
+	roll:	115.92631578947369
+	pitch:	54.875
+	Va:	62.0
+overshoot
+	roll:	0.08527140189789453
+	pitch:	0.21804893319469548
+	Va:	0.7541728141315741
+settling_time
+	roll:	195.34375
+	pitch:	173.13541666666666
+	Va:	391.1875
+	all:	410.5520833333333
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+100/100 scenarios left
+99/100 scenarios left
+98/100 scenarios left
+97/100 scenarios left
+96/100 scenarios left
+95/100 scenarios left
+94/100 scenarios left
+93/100 scenarios left
+92/100 scenarios left
+91/100 scenarios left
+90/100 scenarios left
+89/100 scenarios left
+88/100 scenarios left
+87/100 scenarios left
+86/100 scenarios left
+85/100 scenarios left
+84/100 scenarios left
+83/100 scenarios left
+82/100 scenarios left
+81/100 scenarios left
+80/100 scenarios left
+79/100 scenarios left
+78/100 scenarios left
+77/100 scenarios left
+76/100 scenarios left
+75/100 scenarios left
+74/100 scenarios left
+73/100 scenarios left
+72/100 scenarios left
+71/100 scenarios left
+70/100 scenarios left
+69/100 scenarios left
+68/100 scenarios left
+67/100 scenarios left
+66/100 scenarios left
+65/100 scenarios left
+64/100 scenarios left
+63/100 scenarios left
+62/100 scenarios left
+61/100 scenarios left
+60/100 scenarios left
+59/100 scenarios left
+58/100 scenarios left
+57/100 scenarios left
+56/100 scenarios left
+55/100 scenarios left
+54/100 scenarios left
+53/100 scenarios left
+52/100 scenarios left
+51/100 scenarios left
+50/100 scenarios left
+49/100 scenarios left
+48/100 scenarios left
+47/100 scenarios left
+46/100 scenarios left
+45/100 scenarios left
+44/100 scenarios left
+43/100 scenarios left
+42/100 scenarios left
+41/100 scenarios left
+40/100 scenarios left
+39/100 scenarios left
+38/100 scenarios left
+37/100 scenarios left
+36/100 scenarios left
+35/100 scenarios left
+34/100 scenarios left
+33/100 scenarios left
+32/100 scenarios left
+31/100 scenarios left
+30/100 scenarios left
+29/100 scenarios left
+28/100 scenarios left
+27/100 scenarios left
+26/100 scenarios left
+25/100 scenarios left
+24/100 scenarios left
+23/100 scenarios left
+22/100 scenarios left
+21/100 scenarios left
+20/100 scenarios left
+19/100 scenarios left
+18/100 scenarios left
+17/100 scenarios left
+16/100 scenarios left
+15/100 scenarios left
+14/100 scenarios left
+13/100 scenarios left
+12/100 scenarios left
+11/100 scenarios left
+10/100 scenarios left
+9/100 scenarios left
+8/100 scenarios left
+7/100 scenarios left
+6/100 scenarios left
+5/100 scenarios left
+4/100 scenarios left
+3/100 scenarios left
+2/100 scenarios left
+1/100 scenarios left
+success
+	roll:	1.0
+	pitch:	0.98
+	Va:	0.97
+	all:	0.97
+control_variation
+	all:	4.201848815913306
+rise_time
+	roll:	110.41237113402062
+	pitch:	62.05154639175258
+	Va:	73.70833333333333
+overshoot
+	roll:	0.10449869854972293
+	pitch:	0.2280570340085748
+	Va:	1.0579554156238893
+settling_time
+	roll:	202.68041237113403
+	pitch:	184.55670103092783
+	Va:	423.1340206185567
+	all:	444.7216494845361
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+100/100 scenarios left
+99/100 scenarios left
+98/100 scenarios left
+97/100 scenarios left
+96/100 scenarios left
+95/100 scenarios left
+94/100 scenarios left
+93/100 scenarios left
+92/100 scenarios left
+91/100 scenarios left
+90/100 scenarios left
+89/100 scenarios left
+88/100 scenarios left
+87/100 scenarios left
+86/100 scenarios left
+85/100 scenarios left
+84/100 scenarios left
+83/100 scenarios left
+82/100 scenarios left
+81/100 scenarios left
+80/100 scenarios left
+79/100 scenarios left
+78/100 scenarios left
+77/100 scenarios left
+76/100 scenarios left
+75/100 scenarios left
+74/100 scenarios left
+73/100 scenarios left
+72/100 scenarios left
+71/100 scenarios left
+70/100 scenarios left
+69/100 scenarios left
+68/100 scenarios left
+67/100 scenarios left
+66/100 scenarios left
+65/100 scenarios left
+64/100 scenarios left
+63/100 scenarios left
+62/100 scenarios left
+61/100 scenarios left
+60/100 scenarios left
+59/100 scenarios left
+58/100 scenarios left
+57/100 scenarios left
+56/100 scenarios left
+55/100 scenarios left
+54/100 scenarios left
+53/100 scenarios left
+52/100 scenarios left
+51/100 scenarios left
+50/100 scenarios left
+49/100 scenarios left
+48/100 scenarios left
+47/100 scenarios left
+46/100 scenarios left
+45/100 scenarios left
+44/100 scenarios left
+43/100 scenarios left
+42/100 scenarios left
+41/100 scenarios left
+40/100 scenarios left
+39/100 scenarios left
+38/100 scenarios left
+37/100 scenarios left
+36/100 scenarios left
+35/100 scenarios left
+34/100 scenarios left
+33/100 scenarios left
+32/100 scenarios left
+31/100 scenarios left
+30/100 scenarios left
+29/100 scenarios left
+28/100 scenarios left
+27/100 scenarios left
+26/100 scenarios left
+25/100 scenarios left
+24/100 scenarios left
+23/100 scenarios left
+22/100 scenarios left
+21/100 scenarios left
+20/100 scenarios left
+19/100 scenarios left
+18/100 scenarios left
+17/100 scenarios left
+16/100 scenarios left
+15/100 scenarios left
+14/100 scenarios left
+13/100 scenarios left
+12/100 scenarios left
+11/100 scenarios left
+10/100 scenarios left
+9/100 scenarios left
+8/100 scenarios left
+7/100 scenarios left
+6/100 scenarios left
+5/100 scenarios left
+4/100 scenarios left
+3/100 scenarios left
+2/100 scenarios left
+1/100 scenarios left
+success
+	roll:	1.0
+	pitch:	0.98
+	Va:	0.92
+	all:	0.91
+control_variation
+	all:	4.065413382762024
+rise_time
+	roll:	83.81318681318682
+	pitch:	74.10989010989012
+	Va:	48.75
+overshoot
+	roll:	0.21289829412418537
+	pitch:	0.3279077760941651
+	Va:	1.2894391991568392
+settling_time
+	roll:	214.6043956043956
+	pitch:	224.94505494505495
+	Va:	521.5494505494505
+	all:	563.5604395604396
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+100/100 scenarios left
+99/100 scenarios left
+98/100 scenarios left
+97/100 scenarios left
+96/100 scenarios left
+95/100 scenarios left
+94/100 scenarios left
+93/100 scenarios left
+92/100 scenarios left
+91/100 scenarios left
+90/100 scenarios left
+89/100 scenarios left
+88/100 scenarios left
+87/100 scenarios left
+86/100 scenarios left
+85/100 scenarios left
+84/100 scenarios left
+83/100 scenarios left
+82/100 scenarios left
+81/100 scenarios left
+80/100 scenarios left
+79/100 scenarios left
+78/100 scenarios left
+77/100 scenarios left
+76/100 scenarios left
+75/100 scenarios left
+74/100 scenarios left
+73/100 scenarios left
+72/100 scenarios left
+71/100 scenarios left
+70/100 scenarios left
+69/100 scenarios left
+68/100 scenarios left
+67/100 scenarios left
+66/100 scenarios left
+65/100 scenarios left
+64/100 scenarios left
+63/100 scenarios left
+62/100 scenarios left
+61/100 scenarios left
+60/100 scenarios left
+59/100 scenarios left
+58/100 scenarios left
+57/100 scenarios left
+56/100 scenarios left
+55/100 scenarios left
+54/100 scenarios left
+53/100 scenarios left
+52/100 scenarios left
+51/100 scenarios left
+50/100 scenarios left
+49/100 scenarios left
+48/100 scenarios left
+47/100 scenarios left
+46/100 scenarios left
+45/100 scenarios left
+44/100 scenarios left
+43/100 scenarios left
+42/100 scenarios left
+41/100 scenarios left
+40/100 scenarios left
+39/100 scenarios left
+38/100 scenarios left
+37/100 scenarios left
+36/100 scenarios left
+35/100 scenarios left
+34/100 scenarios left
+33/100 scenarios left
+32/100 scenarios left
+31/100 scenarios left
+30/100 scenarios left
+29/100 scenarios left
+28/100 scenarios left
+27/100 scenarios left
+26/100 scenarios left
+25/100 scenarios left
+24/100 scenarios left
+23/100 scenarios left
+22/100 scenarios left
+21/100 scenarios left
+20/100 scenarios left
+19/100 scenarios left
+18/100 scenarios left
+17/100 scenarios left
+16/100 scenarios left
+15/100 scenarios left
+14/100 scenarios left
+13/100 scenarios left
+12/100 scenarios left
+11/100 scenarios left
+10/100 scenarios left
+9/100 scenarios left
+8/100 scenarios left
+7/100 scenarios left
+6/100 scenarios left
+5/100 scenarios left
+4/100 scenarios left
+3/100 scenarios left
+2/100 scenarios left
+1/100 scenarios left
+success
+	roll:	1.0
+	pitch:	0.96
+	Va:	0.79
+	all:	0.79
+control_variation
+	all:	4.084579840988487
+rise_time
+	roll:	80.2987012987013
+	pitch:	98.17721518987342
+	Va:	46.642857142857146
+overshoot
+	roll:	0.5240464519964525
+	pitch:	0.43727047159409865
+	Va:	2.3101487829169476
+settling_time
+	roll:	246.8860759493671
+	pitch:	272.34177215189874
+	Va:	740.3291139240506
+	all:	756.4556962025316
+[EVAL] Seed 0 on 'none' turbulence...
+[EVAL] Seed 0 on 'light' turbulence...
+[EVAL] Seed 0 on 'moderate' turbulence...
+[EVAL] Seed 0 on 'severe' turbulence...
+[INFO] Seed 1 not completed yet; skipping.
+[INFO] Seed 2 not completed yet; skipping.
+[INFO] Seed 3 not completed yet; skipping.
+[INFO] Seed 4 not completed yet; skipping.
+
+=== REPRODUCTION SUMMARY OVER 1 COMPLETED SEED(S): [0] ===
+
+--- Turbulence: NONE ---
+  All-State Success (%): Paper=100.0 | RepoCNN=100.0 | Ours= 96.0 +/-  0.0
+  roll  -> Rise(s): Paper=0.265, Repo=0.253, Ours=1.159+/-0.000 | Settle(s): Paper=1.584, Repo=1.594, Ours=1.953+/-0.000 | OS(%): Paper= 21, Repo= 25, Ours=  9+/-  0
+  pitch -> Rise(s): Paper=0.661, Repo=0.614, Ours=0.549+/-0.000 | Settle(s): Paper=1.663, Repo=1.580, Ours=1.731+/-0.000 | OS(%): Paper= 31, Repo= 34, Ours= 22+/-  0
+  Va    -> Rise(s): Paper=0.825, Repo=0.803, Ours=0.620+/-0.000 | Settle(s): Paper=2.798, Repo=2.704, Ours=3.912+/-0.000 | OS(%): Paper= 24, Repo= 31, Ours= 75+/-  0
+  Control Var (s^-1)   : Paper=0.517 | RepoCNN=0.638 | Ours=4.214 +/- 0.000
+
+--- Turbulence: LIGHT ---
+  All-State Success (%): Paper=100.0 | RepoCNN=100.0 | Ours= 97.0 +/-  0.0
+  roll  -> Rise(s): Paper=0.210, Repo=0.201, Ours=1.104+/-0.000 | Settle(s): Paper=1.676, Repo=1.652, Ours=2.027+/-0.000 | OS(%): Paper= 33, Repo= 32, Ours= 10+/-  0
+  pitch -> Rise(s): Paper=0.773, Repo=0.657, Ours=0.621+/-0.000 | Settle(s): Paper=2.738, Repo=1.699, Ours=1.846+/-0.000 | OS(%): Paper= 28, Repo= 50, Ours= 23+/-  0
+  Va    -> Rise(s): Paper=0.744, Repo=0.654, Ours=0.737+/-0.000 | Settle(s): Paper=1.806, Repo=2.521, Ours=4.231+/-0.000 | OS(%): Paper= 36, Repo= 52, Ours=106+/-  0
+  Control Var (s^-1)   : Paper=0.748 | RepoCNN=0.779 | Ours=4.202 +/- 0.000
+
+--- Turbulence: MODERATE ---
+  All-State Success (%): Paper= 98.0 | RepoCNN=100.0 | Ours= 91.0 +/-  0.0
+  roll  -> Rise(s): Paper=0.192, Repo=0.185, Ours=0.838+/-0.000 | Settle(s): Paper=2.167, Repo=2.000, Ours=2.146+/-0.000 | OS(%): Paper= 54, Repo= 53, Ours= 21+/-  0
+  pitch -> Rise(s): Paper=1.474, Repo=0.861, Ours=0.741+/-0.000 | Settle(s): Paper=2.438, Repo=2.117, Ours=2.249+/-0.000 | OS(%): Paper= 74, Repo= 87, Ours= 33+/-  0
+  Va    -> Rise(s): Paper=0.934, Repo=0.557, Ours=0.487+/-0.000 | Settle(s): Paper=4.085, Repo=3.747, Ours=5.215+/-0.000 | OS(%): Paper= 54, Repo=105, Ours=129+/-  0
+  Control Var (s^-1)   : Paper=0.913 | RepoCNN=0.823 | Ours=4.065 +/- 0.000
+
+--- Turbulence: SEVERE ---
+  All-State Success (%): Paper= 92.0 | RepoCNN= 97.0 | Ours= 79.0 +/-  0.0
+  roll  -> Rise(s): Paper=0.166, Repo=0.148, Ours=0.803+/-0.000 | Settle(s): Paper=2.903, Repo=2.237, Ours=2.469+/-0.000 | OS(%): Paper=156, Repo= 90, Ours= 52+/-  0
+  pitch -> Rise(s): Paper=1.792, Repo=1.492, Ours=0.982+/-0.000 | Settle(s): Paper=7.049, Repo=2.449, Ours=2.723+/-0.000 | OS(%): Paper= 93, Repo=153, Ours= 44+/-  0
+  Va    -> Rise(s): Paper=1.585, Repo=0.350, Ours=0.466+/-0.000 | Settle(s): Paper=3.280, Repo=6.083, Ours=7.403+/-0.000 | OS(%): Paper=122, Repo=224, Ours=231+/-  0
+  Control Var (s^-1)   : Paper=1.083 | RepoCNN=0.886 | Ours=4.085 +/- 0.000

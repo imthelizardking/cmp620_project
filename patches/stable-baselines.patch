@@ -1,0 +1,9 @@
+diff --git a/stable_baselines/ppo2/ppo2.py b/stable_baselines/ppo2/ppo2.py
+index 7980e8d..103dc30 100644
+--- a/stable_baselines/ppo2/ppo2.py
++++ b/stable_baselines/ppo2/ppo2.py
+@@ -1,3 +1,4 @@
++from collections import deque
+ import time
+ 
+ import gym
