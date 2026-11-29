@@ -920,3 +920,94 @@ WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baseli
 | total_timesteps    | 1829382       |
 | value_loss         | 0.0008956102  |
 --------------------------------------
+--------------------------------------
+| approxkl           | 0.0044266614  |
+| clipfrac           | 0.052734375   |
+| ep_len_mean        | 2e+03         |
+| ep_reward_mean     | -821          |
+| explained_variance | 0.956         |
+| fps                | 269           |
+| n_updates          | 1700          |
+| policy_entropy     | 5.302401      |
+| policy_loss        | -0.0040662587 |
+| serial_timesteps   | 217600        |
+| time_elapsed       | 4.76e+03      |
+| total_timesteps    | 1867782       |
+| value_loss         | 0.0020806827  |
+--------------------------------------
+-------------------------------------
+| approxkl           | 0.0028710251 |
+| clipfrac           | 0.032226562  |
+| ep_len_mean        | 2e+03        |
+| ep_reward_mean     | -806         |
+| explained_variance | 0.355        |
+| fps                | 211          |
+| n_updates          | 1750         |
+| policy_entropy     | 5.332097     |
+| policy_loss        | -0.00322739  |
+| serial_timesteps   | 224000       |
+| time_elapsed       | 4.9e+03      |
+| total_timesteps    | 1906182      |
+| value_loss         | 0.08818564   |
+-------------------------------------
+--------------------------------------
+| approxkl           | 0.0037103095  |
+| clipfrac           | 0.036132812   |
+| ep_len_mean        | 2e+03         |
+| ep_reward_mean     | -799          |
+| explained_variance | 0.908         |
+| fps                | 301           |
+| n_updates          | 1800          |
+| policy_entropy     | 5.3257923     |
+| policy_loss        | -0.0039971434 |
+| serial_timesteps   | 230400        |
+| time_elapsed       | 5.05e+03      |
+| total_timesteps    | 1944582       |
+| value_loss         | 0.005617955   |
+--------------------------------------
+-------------------------------------
+| approxkl           | 0.0042524156 |
+| clipfrac           | 0.04752604   |
+| ep_len_mean        | 2e+03        |
+| ep_reward_mean     | -818         |
+| explained_variance | 0.946        |
+| fps                | 270          |
+| n_updates          | 1850         |
+| policy_entropy     | 5.37702      |
+| policy_loss        | -0.003957843 |
+| serial_timesteps   | 236800       |
+| time_elapsed       | 5.19e+03     |
+| total_timesteps    | 1982982      |
+| value_loss         | 0.0015678863 |
+-------------------------------------
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:858: UserWarning: FixedFormatter should only be used together with FixedLocator
+  self.axis[self.y_units[0]].set_xticklabels(["{0:.1f}".format(tick * self.dt) for tick in xticks])
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:847: UserWarning: The handle <matplotlib.lines.Line2D object at 0x7f56c8f06910> has a label of '_child1' which cannot be automatically added to the legend.
+  self.axis[self.y_units[0]].legend(labeled_lines, [l.get_label() for l in labeled_lines])
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:847: UserWarning: The handle <matplotlib.lines.Line2D object at 0x7f56c7f57350> has a label of '_child1' which cannot be automatically added to the legend.
+  self.axis[self.y_units[0]].legend(labeled_lines, [l.get_label() for l in labeled_lines])
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:847: UserWarning: The handle <matplotlib.lines.Line2D object at 0x7f56c8bf5690> has a label of '_child1' which cannot be automatically added to the legend.
+  self.axis[self.y_units[0]].legend(labeled_lines, [l.get_label() for l in labeled_lines])
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:847: UserWarning: The handle <matplotlib.lines.Line2D object at 0x7f56c7062650> has a label of '_child1' which cannot be automatically added to the legend.
+  self.axis[self.y_units[0]].legend(labeled_lines, [l.get_label() for l in labeled_lines])
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:847: UserWarning: The handle <matplotlib.lines.Line2D object at 0x7f56c8acda50> has a label of '_child1' which cannot be automatically added to the legend.
+  self.axis[self.y_units[0]].legend(labeled_lines, [l.get_label() for l in labeled_lines])
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:847: UserWarning: The handle <matplotlib.lines.Line2D object at 0x7f56c7bf8150> has a label of '_child1' which cannot be automatically added to the legend.
+  self.axis[self.y_units[0]].legend(labeled_lines, [l.get_label() for l in labeled_lines])
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:847: UserWarning: The handle <matplotlib.lines.Line2D object at 0x7f56c9ab60d0> has a label of '_child1' which cannot be automatically added to the legend.
+  self.axis[self.y_units[0]].legend(labeled_lines, [l.get_label() for l in labeled_lines])
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:847: UserWarning: The handle <matplotlib.lines.Line2D object at 0x7f56c70ab510> has a label of '_child1' which cannot be automatically added to the legend.
+  self.axis[self.y_units[0]].legend(labeled_lines, [l.get_label() for l in labeled_lines])
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[DONE] Finished cnn_seed_1 at Sun Nov 29 15:52:05 UTC 2026
