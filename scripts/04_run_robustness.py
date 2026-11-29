@@ -188,7 +188,7 @@ def discover_controllers(include_pretrained=True):
 
 def main():
     parser = argparse.ArgumentParser(description="Run robustness sweeps (noise, delay, aero) across PID & CNN seeds.")
-    parser.add_argument("--sweep", choices=["noise", "delay", "aero", "all"], default="noise")
+    parser.add_argument("--sweep", choices=["noise", "delay", "aero", "all"], default="all")
     parser.add_argument("--turbulence", nargs="+", default=["none", "moderate"], choices=["none", "light", "moderate", "severe"])
     parser.add_argument("--num-envs", type=int, default=4)
     parser.add_argument("--force", action="store_true")

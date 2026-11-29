@@ -42,6 +42,9 @@ done
 if [ -d "$SRC/project_results/logs" ]; then
     cp -rf "$SRC/project_results/logs/"* "$DST/results/logs/" 2>/dev/null || true
 fi
+if [ -d "$SRC/project_results/figures" ]; then
+    cp -rf "$SRC/project_results/figures/"* "$DST/results/plots/" 2>/dev/null || true
+fi
 if [ -d "$SRC/project_results/plots" ]; then
     cp -rf "$SRC/project_results/plots/"* "$DST/results/plots/" 2>/dev/null || true
 fi
