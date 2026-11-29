@@ -1,0 +1,6 @@
+WARNING:tensorflow:From /opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/tensorflow_core/python/summary/summary_iterator.py:68: tf_record_iterator (from tensorflow.python.lib.io.tf_record) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use eager execution and: 
+`tf.data.TFRecordDataset(path)`
+[SAVED] project_results/figures/learning_curves.pdf
+[SAVED] project_results/figures/robustness_degradation_none.pdf
