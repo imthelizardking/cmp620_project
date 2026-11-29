@@ -179,13 +179,15 @@ def plot_robustness_sweeps(turb="none"):
     fig.tight_layout()
     out_p = os.path.join(FIG_DIR, f"robustness_degradation_{turb}.pdf")
     fig.savefig(out_p, bbox_inches="tight")
+    fig.savefig(out_p.replace(".pdf", ".png"), dpi=200, bbox_inches="tight")
     plt.close(fig)
     print(f"[SAVED] {out_p}")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--turb", default="none", choices=["none", "light", "moderate", "severe"])
+    parser.add_argument("--turb", nargs="+", default=["none", "moderate"], choices=["none", "light", "moderate", "severe"])
     args = parser.parse_args()
     plot_learning_curves()
-    plot_robustness_sweeps(turb=args.turb)
+    for t in (args.turb if isinstance(args.turb, list) else [args.turb]):
+        plot_robustness_sweeps(turb=t)
