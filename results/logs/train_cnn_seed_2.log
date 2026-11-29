@@ -773,3 +773,151 @@ WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baseli
 | total_timesteps    | 1728000      |
 | value_loss         | 0.0009503054 |
 -------------------------------------
+-------------------------------------
+| approxkl           | 0.0022678794 |
+| clipfrac           | 0.024414062  |
+| ep_len_mean        | 2e+03        |
+| ep_reward_mean     | -828         |
+| explained_variance | 0.659        |
+| fps                | 243          |
+| n_updates          | 2300         |
+| policy_entropy     | 4.536461     |
+| policy_loss        | 0.001014163  |
+| serial_timesteps   | 294400       |
+| time_elapsed       | 8.06e+03     |
+| total_timesteps    | 1766400      |
+| value_loss         | 0.024725504  |
+-------------------------------------
+-------------------------------------
+| approxkl           | 0.0028355867 |
+| clipfrac           | 0.034179688  |
+| ep_len_mean        | 2e+03        |
+| ep_reward_mean     | -798         |
+| explained_variance | 0.917        |
+| fps                | 243          |
+| n_updates          | 2350         |
+| policy_entropy     | 4.5717688    |
+| policy_loss        | -0.004194467 |
+| serial_timesteps   | 300800       |
+| time_elapsed       | 8.21e+03     |
+| total_timesteps    | 1804800      |
+| value_loss         | 0.0059196516 |
+-------------------------------------
+-------------------------------------
+| approxkl           | 0.0036582719 |
+| clipfrac           | 0.045572918  |
+| ep_len_mean        | 2e+03        |
+| ep_reward_mean     | -783         |
+| explained_variance | 0.99         |
+| fps                | 294          |
+| n_updates          | 2400         |
+| policy_entropy     | 4.5676394    |
+| policy_loss        | -0.007929    |
+| serial_timesteps   | 307200       |
+| time_elapsed       | 8.35e+03     |
+| total_timesteps    | 1843200      |
+| value_loss         | 0.0019123233 |
+-------------------------------------
+--------------------------------------
+| approxkl           | 0.005329084   |
+| clipfrac           | 0.056315105   |
+| ep_len_mean        | 2e+03         |
+| ep_reward_mean     | -773          |
+| explained_variance | 0.811         |
+| fps                | 243           |
+| n_updates          | 2450          |
+| policy_entropy     | 4.5561695     |
+| policy_loss        | -0.0029440336 |
+| serial_timesteps   | 313600        |
+| time_elapsed       | 8.5e+03       |
+| total_timesteps    | 1881600       |
+| value_loss         | 0.0122651085  |
+--------------------------------------
+--------------------------------------
+| approxkl           | 0.0030249702  |
+| clipfrac           | 0.028645834   |
+| ep_len_mean        | 2e+03         |
+| ep_reward_mean     | -766          |
+| explained_variance | 0.99          |
+| fps                | 280           |
+| n_updates          | 2500          |
+| policy_entropy     | 4.556395      |
+| policy_loss        | -0.0022890333 |
+| serial_timesteps   | 320000        |
+| time_elapsed       | 8.65e+03      |
+| total_timesteps    | 1920000       |
+| value_loss         | 0.0014576995  |
+--------------------------------------
+--------------------------------------
+| approxkl           | 0.0031129443  |
+| clipfrac           | 0.03808594    |
+| ep_len_mean        | 2e+03         |
+| ep_reward_mean     | -767          |
+| explained_variance | 0.668         |
+| fps                | 237           |
+| n_updates          | 2550          |
+| policy_entropy     | 4.535851      |
+| policy_loss        | -0.0035496585 |
+| serial_timesteps   | 326400        |
+| time_elapsed       | 8.8e+03       |
+| total_timesteps    | 1958400       |
+| value_loss         | 0.019616095   |
+--------------------------------------
+--------------------------------------
+| approxkl           | 0.0019340625  |
+| clipfrac           | 0.014973958   |
+| ep_len_mean        | 2e+03         |
+| ep_reward_mean     | -769          |
+| explained_variance | 0.814         |
+| fps                | 224           |
+| n_updates          | 2600          |
+| policy_entropy     | 4.505536      |
+| policy_loss        | -0.0016992908 |
+| serial_timesteps   | 332800        |
+| time_elapsed       | 8.95e+03      |
+| total_timesteps    | 1996800       |
+| value_loss         | 0.012584471   |
+--------------------------------------
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:858: UserWarning: FixedFormatter should only be used together with FixedLocator
+  self.axis[self.y_units[0]].set_xticklabels(["{0:.1f}".format(tick * self.dt) for tick in xticks])
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:847: UserWarning: The handle <matplotlib.lines.Line2D object at 0x77f827d10510> has a label of '_child1' which cannot be automatically added to the legend.
+  self.axis[self.y_units[0]].legend(labeled_lines, [l.get_label() for l in labeled_lines])
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:847: UserWarning: The handle <matplotlib.lines.Line2D object at 0x77f8285d3750> has a label of '_child1' which cannot be automatically added to the legend.
+  self.axis[self.y_units[0]].legend(labeled_lines, [l.get_label() for l in labeled_lines])
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:847: UserWarning: The handle <matplotlib.lines.Line2D object at 0x77f8278fee90> has a label of '_child1' which cannot be automatically added to the legend.
+  self.axis[self.y_units[0]].legend(labeled_lines, [l.get_label() for l in labeled_lines])
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:847: UserWarning: The handle <matplotlib.lines.Line2D object at 0x77f825f36550> has a label of '_child1' which cannot be automatically added to the legend.
+  self.axis[self.y_units[0]].legend(labeled_lines, [l.get_label() for l in labeled_lines])
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:847: UserWarning: The handle <matplotlib.lines.Line2D object at 0x77f8266c2c90> has a label of '_child1' which cannot be automatically added to the legend.
+  self.axis[self.y_units[0]].legend(labeled_lines, [l.get_label() for l in labeled_lines])
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:847: UserWarning: The handle <matplotlib.lines.Line2D object at 0x77f828dbd550> has a label of '_child1' which cannot be automatically added to the legend.
+  self.axis[self.y_units[0]].legend(labeled_lines, [l.get_label() for l in labeled_lines])
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:847: UserWarning: The handle <matplotlib.lines.Line2D object at 0x77f82714a390> has a label of '_child1' which cannot be automatically added to the legend.
+  self.axis[self.y_units[0]].legend(labeled_lines, [l.get_label() for l in labeled_lines])
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:847: UserWarning: The handle <matplotlib.lines.Line2D object at 0x77f826662290> has a label of '_child1' which cannot be automatically added to the legend.
+  self.axis[self.y_units[0]].legend(labeled_lines, [l.get_label() for l in labeled_lines])
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:847: UserWarning: The handle <matplotlib.lines.Line2D object at 0x77f825ab9a90> has a label of '_child1' which cannot be automatically added to the legend.
+  self.axis[self.y_units[0]].legend(labeled_lines, [l.get_label() for l in labeled_lines])
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:847: UserWarning: The handle <matplotlib.lines.Line2D object at 0x77f8285adc90> has a label of '_child1' which cannot be automatically added to the legend.
+  self.axis[self.y_units[0]].legend(labeled_lines, [l.get_label() for l in labeled_lines])
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:847: UserWarning: The handle <matplotlib.lines.Line2D object at 0x77f8288fe190> has a label of '_child1' which cannot be automatically added to the legend.
+  self.axis[self.y_units[0]].legend(labeled_lines, [l.get_label() for l in labeled_lines])
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:847: UserWarning: The handle <matplotlib.lines.Line2D object at 0x77f826df9c10> has a label of '_child1' which cannot be automatically added to the legend.
+  self.axis[self.y_units[0]].legend(labeled_lines, [l.get_label() for l in labeled_lines])
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:847: UserWarning: The handle <matplotlib.lines.Line2D object at 0x77f82744f710> has a label of '_child1' which cannot be automatically added to the legend.
+  self.axis[self.y_units[0]].legend(labeled_lines, [l.get_label() for l in labeled_lines])
+/home/codespace/rlproject/pyfly/pyfly/pyfly.py:847: UserWarning: The handle <matplotlib.lines.Line2D object at 0x77f82717b110> has a label of '_child1' which cannot be automatically added to the legend.
+  self.axis[self.y_units[0]].legend(labeled_lines, [l.get_label() for l in labeled_lines])
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[DONE] Finished cnn_seed_2 at Sun Nov 29 19:01:25 UTC 2026

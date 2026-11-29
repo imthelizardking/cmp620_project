@@ -1,0 +1,10 @@
+[SKIP] Found project_results/reproduction/cnn_seed_0_none.npy
+[SKIP] Found project_results/reproduction/cnn_seed_0_light.npy
+[SKIP] Found project_results/reproduction/cnn_seed_0_moderate.npy
+[SKIP] Found project_results/reproduction/cnn_seed_0_severe.npy
+[SKIP] Found project_results/reproduction/cnn_seed_1_none.npy
+[SKIP] Found project_results/reproduction/cnn_seed_1_light.npy
+[SKIP] Found project_results/reproduction/cnn_seed_1_moderate.npy
+[SKIP] Found project_results/reproduction/cnn_seed_1_severe.npy
+[EVAL] Seed 2 on 'none' turbulence...
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
