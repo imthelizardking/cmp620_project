@@ -1077,3 +1077,39 @@ If you depend on functionality not listed there, please file an issue.
 /opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
   warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
   -> cnn_seed_0      | noise_2.0x     | Succ= 91.0% | Settle= 5.67s | CV=4.560
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+
+================ SWEEP: NOISE | TURB: NONE ================
+  -> pid             | noise_0.0x     | Succ=100.0% | Settle= 2.53s | CV=0.282
+  -> cnn_pretrained  | noise_0.0x     | Succ=100.0% | Settle= 2.88s | CV=0.638
+  -> cnn_seed_0      | noise_0.0x     | Succ= 96.0% | Settle= 4.11s | CV=4.214
+  -> pid             | noise_0.5x     | Succ=100.0% | Settle= 2.53s | CV=2.562
+  -> cnn_pretrained  | noise_0.5x     | Succ=100.0% | Settle= 2.88s | CV=2.572
+  -> cnn_seed_0      | noise_0.5x     | Succ= 95.0% | Settle= 4.05s | CV=4.240
+  -> pid             | noise_1.0x     | Succ=100.0% | Settle= 2.53s | CV=5.013
+  -> cnn_pretrained  | noise_1.0x     | Succ=100.0% | Settle= 2.88s | CV=4.699
+  -> cnn_seed_0      | noise_1.0x     | Succ= 95.0% | Settle= 4.12s | CV=4.319
+  -> pid             | noise_2.0x     | Succ=100.0% | Settle= 2.55s | CV=10.066
+  -> cnn_pretrained  | noise_2.0x     | Succ= 99.0% | Settle= 3.00s | CV=8.487
+  -> cnn_seed_0      | noise_2.0x     | Succ= 95.0% | Settle= 4.15s | CV=4.681
+
+================ SWEEP: NOISE | TURB: MODERATE ================
+  -> pid             | noise_0.0x     | Succ= 93.0% | Settle= 3.38s | CV=0.703
+  -> cnn_pretrained  | noise_0.0x     | Succ=100.0% | Settle= 3.89s | CV=0.823
+  -> cnn_seed_0      | noise_0.0x     | Succ= 91.0% | Settle= 5.64s | CV=4.065
+  -> pid             | noise_0.5x     | Succ= 93.0% | Settle= 3.39s | CV=2.816
+  -> cnn_pretrained  | noise_0.5x     | Succ=100.0% | Settle= 3.88s | CV=2.456
+  -> cnn_seed_0      | noise_0.5x     | Succ= 90.0% | Settle= 5.51s | CV=4.072
+  -> pid             | noise_1.0x     | Succ= 93.0% | Settle= 3.40s | CV=5.295
+  -> cnn_pretrained  | noise_1.0x     | Succ= 98.0% | Settle= 3.82s | CV=4.436
+  -> cnn_seed_0      | noise_1.0x     | Succ= 90.0% | Settle= 5.70s | CV=4.183
+  -> pid             | noise_2.0x     | Succ= 92.0% | Settle= 3.29s | CV=10.028
+  -> cnn_pretrained  | noise_2.0x     | Succ= 97.0% | Settle= 3.87s | CV=8.002
+  -> cnn_seed_0      | noise_2.0x     | Succ= 91.0% | Settle= 5.67s | CV=4.560
