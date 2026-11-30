@@ -428,3 +428,123 @@ WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baseli
 | total_timesteps    | 844800        |
 | value_loss         | 0.0035316094  |
 --------------------------------------
+-------------------------------------
+| approxkl           | 0.0017681469 |
+| clipfrac           | 0.016601562  |
+| ep_len_mean        | 2e+03        |
+| ep_reward_mean     | -1.1e+03     |
+| explained_variance | 0.963        |
+| fps                | 294          |
+| n_updates          | 1150         |
+| policy_entropy     | 4.7202682    |
+| policy_loss        | -0.005034238 |
+| serial_timesteps   | 147200       |
+| time_elapsed       | 4.09e+03     |
+| total_timesteps    | 883200       |
+| value_loss         | 0.0031683743 |
+-------------------------------------
+--------------------------------------
+| approxkl           | 0.003978843   |
+| clipfrac           | 0.045898438   |
+| ep_len_mean        | 1.99e+03      |
+| ep_reward_mean     | -1.11e+03     |
+| explained_variance | 0.967         |
+| fps                | 260           |
+| n_updates          | 1200          |
+| policy_entropy     | 4.7424545     |
+| policy_loss        | -0.0044202036 |
+| serial_timesteps   | 153600        |
+| time_elapsed       | 4.24e+03      |
+| total_timesteps    | 921600        |
+| value_loss         | 0.004216506   |
+--------------------------------------
+-------------------------------------
+| approxkl           | 0.0025036721 |
+| clipfrac           | 0.024414062  |
+| ep_len_mean        | 1.98e+03     |
+| ep_reward_mean     | -1.12e+03    |
+| explained_variance | 0.984        |
+| fps                | 266          |
+| n_updates          | 1250         |
+| policy_entropy     | 4.7634177    |
+| policy_loss        | -0.009020445 |
+| serial_timesteps   | 160000       |
+| time_elapsed       | 4.39e+03     |
+| total_timesteps    | 960000       |
+| value_loss         | 0.0023109736 |
+-------------------------------------
+-------------------------------------
+| approxkl           | 0.0015823352 |
+| clipfrac           | 0.013020834  |
+| ep_len_mean        | 1.98e+03     |
+| ep_reward_mean     | -1.11e+03    |
+| explained_variance | 0.983        |
+| fps                | 285          |
+| n_updates          | 1300         |
+| policy_entropy     | 4.742528     |
+| policy_loss        | -0.004465683 |
+| serial_timesteps   | 166400       |
+| time_elapsed       | 4.53e+03     |
+| total_timesteps    | 998400       |
+| value_loss         | 0.002471151  |
+-------------------------------------
+--------------------------------------
+| approxkl           | 0.0015610581  |
+| clipfrac           | 0.011067709   |
+| ep_len_mean        | 1.98e+03      |
+| ep_reward_mean     | -1.12e+03     |
+| explained_variance | 0.944         |
+| fps                | 333           |
+| n_updates          | 1350          |
+| policy_entropy     | 4.7417917     |
+| policy_loss        | -0.0027931856 |
+| serial_timesteps   | 172800        |
+| time_elapsed       | 4.67e+03      |
+| total_timesteps    | 1036800       |
+| value_loss         | 0.004325316   |
+--------------------------------------
+-------------------------------------
+| approxkl           | 0.0033464602 |
+| clipfrac           | 0.03873698   |
+| ep_len_mean        | 1.98e+03     |
+| ep_reward_mean     | -1.12e+03    |
+| explained_variance | 0.973        |
+| fps                | 275          |
+| n_updates          | 1400         |
+| policy_entropy     | 4.7387333    |
+| policy_loss        | -0.009568737 |
+| serial_timesteps   | 179200       |
+| time_elapsed       | 4.81e+03     |
+| total_timesteps    | 1075200      |
+| value_loss         | 0.0030439035 |
+-------------------------------------
+-------------------------------------
+| approxkl           | 0.001983344  |
+| clipfrac           | 0.017252605  |
+| ep_len_mean        | 1.98e+03     |
+| ep_reward_mean     | -1.12e+03    |
+| explained_variance | 0.933        |
+| fps                | 274          |
+| n_updates          | 1450         |
+| policy_entropy     | 4.7385073    |
+| policy_loss        | -0.003236901 |
+| serial_timesteps   | 185600       |
+| time_elapsed       | 4.96e+03     |
+| total_timesteps    | 1113600      |
+| value_loss         | 0.0033308289 |
+-------------------------------------
+--------------------------------------
+| approxkl           | 0.0012475033  |
+| clipfrac           | 0.010416667   |
+| ep_len_mean        | 1.99e+03      |
+| ep_reward_mean     | -1.1e+03      |
+| explained_variance | 0.976         |
+| fps                | 325           |
+| n_updates          | 1500          |
+| policy_entropy     | 4.758805      |
+| policy_loss        | -0.0020855637 |
+| serial_timesteps   | 192000        |
+| time_elapsed       | 5.09e+03      |
+| total_timesteps    | 1152000       |
+| value_loss         | 0.0026863678  |
+--------------------------------------
