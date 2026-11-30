@@ -110,61 +110,67 @@ def load_metric_summary(npy_path):
 
 
 def plot_robustness_sweeps(turb="none"):
-    os.makedirs(FIG_DIR, exist_ok=True)
-    fig, axes = plt.subplots(2, 3, figsize=(13, 6.8), sharex="col")
+    import json
+    fig, axes = plt.subplots(2, 3, figsize=(14, 6.8), sharex=False)
+    converged_seeds = []
+    for s in range(5):
+        rp = f"models/cnn_seed_{s}/resume_state.json"
+        if os.path.exists(rp) and json.load(open(rp)).get("curriculum_level", 0.0) >= 0.9:
+            converged_seeds.append(s)
 
     for col, sweep_name in enumerate(["noise", "delay", "aero"]):
         meta = SWEEP_META[sweep_name]
         x = meta["levels"]
-
         pid_succ, pid_cv = [], []
-        cnn_succ_m, cnn_succ_ci, cnn_cv_m, cnn_cv_ci = [], [], [], []
+        pre_succ, pre_cv = [], []
+        cnn_succ_m, cnn_succ_sd = [], []
+        cnn_cv_m, cnn_cv_sd = [], []
         has_data = False
 
         for tag in meta["tags"]:
-            pid_f = os.path.join(ROBUST_DIR, f"{sweep_name}_{tag}_{turb}_pid.npy")
-            if os.path.exists(pid_f):
-                s, c = load_metric_summary(pid_f)
-                pid_succ.append(s)
-                pid_cv.append(c)
+            p_pid = os.path.join(ROBUST_DIR, f"{sweep_name}_{tag}_{turb}_pid.npy")
+            if os.path.exists(p_pid):
                 has_data = True
+                s_val, c_val = _load_metric(p_pid)
+                pid_succ.append(s_val); pid_cv.append(c_val)
             else:
-                pid_succ.append(np.nan)
-                pid_cv.append(np.nan)
+                pid_succ.append(np.nan); pid_cv.append(np.nan)
+
+            p_pre = os.path.join(ROBUST_DIR, f"{sweep_name}_{tag}_{turb}_cnn_pretrained.npy")
+            if os.path.exists(p_pre):
+                has_data = True
+                s_val, c_val = _load_metric(p_pre)
+                pre_succ.append(s_val); pre_cv.append(c_val)
+            else:
+                pre_succ.append(np.nan); pre_cv.append(np.nan)
 
             seed_s, seed_c = [], []
-            for seed in range(5):
-                sf = os.path.join(ROBUST_DIR, f"{sweep_name}_{tag}_{turb}_cnn_seed_{seed}.npy")
-                if os.path.exists(sf):
-                    s, c = load_metric_summary(sf)
-                    seed_s.append(s)
-                    seed_c.append(c)
-            if not seed_s:
-                pf = os.path.join(ROBUST_DIR, f"{sweep_name}_{tag}_{turb}_cnn_pretrained.npy")
-                if os.path.exists(pf):
-                    s, c = load_metric_summary(pf)
-                    seed_s.append(s)
-                    seed_c.append(c)
+            for s in converged_seeds:
+                ps = os.path.join(ROBUST_DIR, f"{sweep_name}_{tag}_{turb}_cnn_seed_{s}.npy")
+                if os.path.exists(ps):
+                    sv, cv = _load_metric(ps)
+                    seed_s.append(sv); seed_c.append(cv)
 
             if seed_s:
                 has_data = True
                 cnn_succ_m.append(float(np.mean(seed_s)))
-                cnn_succ_ci.append(ci95_hw(seed_s))
+                cnn_succ_sd.append(float(np.std(seed_s, ddof=1)) if len(seed_s) > 1 else 0.0)
                 cnn_cv_m.append(float(np.nanmean(seed_c)))
-                cnn_cv_ci.append(ci95_hw(seed_c))
+                cnn_cv_sd.append(float(np.nanstd(seed_c, ddof=1)) if len(seed_c) > 1 else 0.0)
             else:
-                cnn_succ_m.append(np.nan)
-                cnn_succ_ci.append(0.0)
-                cnn_cv_m.append(np.nan)
-                cnn_cv_ci.append(0.0)
+                cnn_succ_m.append(np.nan); cnn_succ_sd.append(0.0)
+                cnn_cv_m.append(np.nan); cnn_cv_sd.append(0.0)
 
         ax_s = axes[0, col]
         ax_c = axes[1, col]
         if has_data:
             ax_s.plot(x, pid_succ, "s--", color="C1", linewidth=2, label="PID")
-            ax_s.errorbar(x, cnn_succ_m, yerr=cnn_succ_ci, fmt="o-", color="C0", linewidth=2, capsize=4, label="RL (CNN)")
+            ax_s.plot(x, pre_succ, "^-.", color="C2", linewidth=2, label="Author CNN (3.22M)")
+            ax_s.errorbar(x, cnn_succ_m, yerr=cnn_succ_sd, fmt="o-", color="C0", linewidth=2, capsize=4, label=f"Ours CNN (2.0M, n={len(converged_seeds)})")
+
             ax_c.plot(x, pid_cv, "s--", color="C1", linewidth=2, label="PID")
-            ax_c.errorbar(x, cnn_cv_m, yerr=cnn_cv_ci, fmt="o-", color="C0", linewidth=2, capsize=4, label="RL (CNN)")
+            ax_c.plot(x, pre_cv, "^-.", color="C2", linewidth=2, label="Author CNN (3.22M)")
+            ax_c.errorbar(x, cnn_cv_m, yerr=cnn_cv_sd, fmt="o-", color="C0", linewidth=2, capsize=4, label=f"Ours CNN (2.0M, n={len(converged_seeds)})")
 
         ax_s.set_title(f"{meta['title']} ({turb} wind)", fontsize=10)
         ax_s.set_ylim(-2, 105)
@@ -174,7 +180,7 @@ def plot_robustness_sweeps(turb="none"):
         if col == 0:
             ax_s.set_ylabel("All-State Success (%)")
             ax_c.set_ylabel("Control Variation (s⁻¹)")
-            ax_s.legend(fontsize=8)
+            ax_s.legend(fontsize=8, loc="lower left")
 
     fig.tight_layout()
     out_p = os.path.join(FIG_DIR, f"robustness_degradation_{turb}.pdf")

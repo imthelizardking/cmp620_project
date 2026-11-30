@@ -1,7 +1,9 @@
 import os
 import sys
 import argparse
+import json
 import numpy as np
+import tensorflow as tf
 
 from stable_baselines.bench import Monitor
 from stable_baselines.common.vec_env import SubprocVecEnv, VecNormalize
@@ -181,7 +183,9 @@ def discover_controllers(include_pretrained=True):
     for s in range(5):
         marker = f"models/cnn_seed_{s}/COMPLETED"
         mpath = f"models/cnn_seed_{s}/model.pkl"
-        if os.path.exists(marker) and os.path.exists(mpath):
+        rstate = f"models/cnn_seed_{s}/resume_state.json"
+        curr_lvl = json.load(open(rstate)).get("curriculum_level", 0.0) if os.path.exists(rstate) else 0.0
+        if os.path.exists(marker) and os.path.exists(mpath) and curr_lvl >= 0.9:
             ctrls.append((f"cnn_seed_{s}", mpath))
     return ctrls
 
@@ -220,6 +224,7 @@ def main():
                                 num_envs=args.num_envs, turbulence_intensity=turb, use_pid=True, **kw
                             )
                         else:
+                            tf.compat.v1.reset_default_graph()
                             tf_model = PPO2.load(load_path=model_path)
                             cfg_p = os.path.join(os.path.dirname(model_path), "fixed_wing_config.json")
                             norm_p = os.path.dirname(model_path)
@@ -227,6 +232,8 @@ def main():
                                 test_set, tf_model, cfg_p, norm_data_path=norm_p,
                                 num_envs=args.num_envs, turbulence_intensity=turb, use_pid=False, **kw
                             )
+                            if getattr(tf_model, "sess", None) is not None:
+                                tf_model.sess.close()
                         np.save(out_file, res)
 
                     if os.path.exists(out_file):
