@@ -97,11 +97,20 @@ def plot_learning_curves():
     fig.tight_layout()
     out_p = os.path.join(FIG_DIR, "learning_curves.pdf")
     fig.savefig(out_p, bbox_inches="tight")
+    fig.savefig(out_p.replace(".pdf", ".png"), dpi=200, bbox_inches="tight")
     plt.close(fig)
     print(f"[SAVED] {out_p}")
 
 
 def load_metric_summary(npy_path):
+    r = np.load(npy_path, allow_pickle=True).item()
+    s_all = r["success"]["all"]
+    succ = float(np.mean(s_all) * 100.0)
+    cv = float(np.nanmean([v if s_all[i] else np.nan for i, v in enumerate(r["control_variation"]["all"])]))
+    return succ, cv
+
+
+def _load_metric(npy_path):
     r = np.load(npy_path, allow_pickle=True).item()
     s_all = r["success"]["all"]
     succ = float(np.mean(s_all) * 100.0)
