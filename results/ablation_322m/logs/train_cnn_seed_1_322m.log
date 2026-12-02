@@ -160,3 +160,108 @@ WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baseli
 | total_timesteps    | 2153478       |
 | value_loss         | 0.0015593695  |
 --------------------------------------
+-------------------------------------
+| approxkl           | 0.0035206059 |
+| clipfrac           | 0.041992188  |
+| ep_len_mean        | 2e+03        |
+| ep_reward_mean     | -827         |
+| explained_variance | 0.0424       |
+| fps                | 222          |
+| n_updates          | 250          |
+| policy_entropy     | 5.613502     |
+| policy_loss        | -0.004403515 |
+| serial_timesteps   | 32000        |
+| time_elapsed       | 676          |
+| total_timesteps    | 2191878      |
+| value_loss         | 0.11717813   |
+-------------------------------------
+-------------------------------------
+| approxkl           | 0.0013897044 |
+| clipfrac           | 0.012695313  |
+| ep_len_mean        | 2e+03        |
+| ep_reward_mean     | -844         |
+| explained_variance | 0.821        |
+| fps                | 355          |
+| n_updates          | 300          |
+| policy_entropy     | 5.627551     |
+| policy_loss        | -0.003676953 |
+| serial_timesteps   | 38400        |
+| time_elapsed       | 806          |
+| total_timesteps    | 2230278      |
+| value_loss         | 0.004062321  |
+-------------------------------------
+--------------------------------------
+| approxkl           | 0.0021421334  |
+| clipfrac           | 0.013020833   |
+| ep_len_mean        | 2e+03         |
+| ep_reward_mean     | -864          |
+| explained_variance | 0.907         |
+| fps                | 246           |
+| n_updates          | 350           |
+| policy_entropy     | 5.6797442     |
+| policy_loss        | -0.0009430745 |
+| serial_timesteps   | 44800         |
+| time_elapsed       | 936           |
+| total_timesteps    | 2268678       |
+| value_loss         | 0.0008524848  |
+--------------------------------------
+--------------------------------------
+| approxkl           | 0.0038260196  |
+| clipfrac           | 0.040690105   |
+| ep_len_mean        | 2e+03         |
+| ep_reward_mean     | -867          |
+| explained_variance | 0.953         |
+| fps                | 275           |
+| n_updates          | 400           |
+| policy_entropy     | 5.703081      |
+| policy_loss        | -0.0020177304 |
+| serial_timesteps   | 51200         |
+| time_elapsed       | 1.07e+03      |
+| total_timesteps    | 2307078       |
+| value_loss         | 0.0010469032  |
+--------------------------------------
+-------------------------------------
+| approxkl           | 0.0014281784 |
+| clipfrac           | 0.013346354  |
+| ep_len_mean        | 2e+03        |
+| ep_reward_mean     | -885         |
+| explained_variance | 0.966        |
+| fps                | 306          |
+| n_updates          | 450          |
+| policy_entropy     | 5.71114      |
+| policy_loss        | -0.003724641 |
+| serial_timesteps   | 57600        |
+| time_elapsed       | 1.21e+03     |
+| total_timesteps    | 2345478      |
+| value_loss         | 0.0022118522 |
+-------------------------------------
+--------------------------------------
+| approxkl           | 0.0025272188  |
+| clipfrac           | 0.027994791   |
+| ep_len_mean        | 2e+03         |
+| ep_reward_mean     | -892          |
+| explained_variance | 0.197         |
+| fps                | 216           |
+| n_updates          | 500           |
+| policy_entropy     | 5.6889987     |
+| policy_loss        | -0.0029582914 |
+| serial_timesteps   | 64000         |
+| time_elapsed       | 1.35e+03      |
+| total_timesteps    | 2383878       |
+| value_loss         | 0.14059316    |
+--------------------------------------
+--------------------------------------
+| approxkl           | 0.002166451   |
+| clipfrac           | 0.02083333    |
+| ep_len_mean        | 2e+03         |
+| ep_reward_mean     | -870          |
+| explained_variance | 0.928         |
+| fps                | 307           |
+| n_updates          | 550           |
+| policy_entropy     | 5.71555       |
+| policy_loss        | -0.0033950575 |
+| serial_timesteps   | 70400         |
+| time_elapsed       | 1.49e+03      |
+| total_timesteps    | 2422278       |
+| value_loss         | 0.005574551   |
+--------------------------------------
