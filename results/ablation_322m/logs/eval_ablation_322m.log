@@ -6,7 +6,2537 @@ For more information, please see:
   * https://github.com/tensorflow/io (for I/O related ops)
 If you depend on functionality not listed there, please file an issue.
 
-Traceback (most recent call last):
-  File "scripts/06_run_ablation_322m.py", line 14, in <module>
-    from evaluate_controller import evaluate_model_on_set
-ModuleNotFoundError: No module named 'evaluate_controller'
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/common/misc_util.py:26: The name tf.set_random_seed is deprecated. Please use tf.compat.v1.set_random_seed instead.
+
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/common/tf_util.py:191: The name tf.ConfigProto is deprecated. Please use tf.compat.v1.ConfigProto instead.
+
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/common/tf_util.py:200: The name tf.Session is deprecated. Please use tf.compat.v1.Session instead.
+
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/common/policies.py:180: The name tf.variable_scope is deprecated. Please use tf.compat.v1.variable_scope instead.
+
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/common/input.py:25: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/common/tf_layers.py:103: The name tf.get_variable is deprecated. Please use tf.compat.v1.get_variable instead.
+
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/common/distributions.py:452: The name tf.random_normal is deprecated. Please use tf.random.normal instead.
+
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/ppo2/ppo2.py:195: The name tf.summary.scalar is deprecated. Please use tf.compat.v1.summary.scalar instead.
+
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/ppo2/ppo2.py:203: The name tf.trainable_variables is deprecated. Please use tf.compat.v1.trainable_variables instead.
+
+WARNING:tensorflow:From /opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/tensorflow_core/python/ops/math_grad.py:1424: where (from tensorflow.python.ops.array_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use tf.where in 2.0, which has the same broadcast rule as np.where
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/ppo2/ppo2.py:211: The name tf.train.AdamOptimizer is deprecated. Please use tf.compat.v1.train.AdamOptimizer instead.
+
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/ppo2/ppo2.py:245: The name tf.global_variables_initializer is deprecated. Please use tf.compat.v1.global_variables_initializer instead.
+
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/ppo2/ppo2.py:247: The name tf.summary.merge_all is deprecated. Please use tf.compat.v1.summary.merge_all instead.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+100/100 scenarios left
+99/100 scenarios left
+98/100 scenarios left
+97/100 scenarios left
+96/100 scenarios left
+95/100 scenarios left
+94/100 scenarios left
+93/100 scenarios left
+92/100 scenarios left
+91/100 scenarios left
+90/100 scenarios left
+89/100 scenarios left
+88/100 scenarios left
+87/100 scenarios left
+86/100 scenarios left
+85/100 scenarios left
+84/100 scenarios left
+83/100 scenarios left
+82/100 scenarios left
+81/100 scenarios left
+80/100 scenarios left
+79/100 scenarios left
+78/100 scenarios left
+77/100 scenarios left
+76/100 scenarios left
+75/100 scenarios left
+74/100 scenarios left
+73/100 scenarios left
+72/100 scenarios left
+71/100 scenarios left
+70/100 scenarios left
+69/100 scenarios left
+68/100 scenarios left
+67/100 scenarios left
+66/100 scenarios left
+65/100 scenarios left
+64/100 scenarios left
+63/100 scenarios left
+62/100 scenarios left
+61/100 scenarios left
+60/100 scenarios left
+59/100 scenarios left
+58/100 scenarios left
+57/100 scenarios left
+56/100 scenarios left
+55/100 scenarios left
+54/100 scenarios left
+53/100 scenarios left
+52/100 scenarios left
+51/100 scenarios left
+50/100 scenarios left
+49/100 scenarios left
+48/100 scenarios left
+47/100 scenarios left
+46/100 scenarios left
+45/100 scenarios left
+44/100 scenarios left
+43/100 scenarios left
+42/100 scenarios left
+41/100 scenarios left
+40/100 scenarios left
+39/100 scenarios left
+38/100 scenarios left
+37/100 scenarios left
+36/100 scenarios left
+35/100 scenarios left
+34/100 scenarios left
+33/100 scenarios left
+32/100 scenarios left
+31/100 scenarios left
+30/100 scenarios left
+29/100 scenarios left
+28/100 scenarios left
+27/100 scenarios left
+26/100 scenarios left
+25/100 scenarios left
+24/100 scenarios left
+23/100 scenarios left
+22/100 scenarios left
+21/100 scenarios left
+20/100 scenarios left
+19/100 scenarios left
+18/100 scenarios left
+17/100 scenarios left
+16/100 scenarios left
+15/100 scenarios left
+14/100 scenarios left
+13/100 scenarios left
+12/100 scenarios left
+11/100 scenarios left
+10/100 scenarios left
+9/100 scenarios left
+8/100 scenarios left
+7/100 scenarios left
+6/100 scenarios left
+5/100 scenarios left
+4/100 scenarios left
+3/100 scenarios left
+2/100 scenarios left
+1/100 scenarios left
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+success
+	roll:	1.0
+	pitch:	1.0
+	Va:	0.92
+	all:	0.92
+control_variation
+	all:	4.071575426905158
+rise_time
+	roll:	56.76470588235294
+	pitch:	38.32967032967033
+	Va:	86.16666666666667
+overshoot
+	roll:	0.1867148293657536
+	pitch:	0.3100044349571848
+	Va:	0.5387359885804367
+settling_time
+	roll:	167.5108695652174
+	pitch:	188.95652173913044
+	Va:	399.0108695652174
+	all:	441.1304347826087
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+100/100 scenarios left
+99/100 scenarios left
+98/100 scenarios left
+97/100 scenarios left
+96/100 scenarios left
+95/100 scenarios left
+94/100 scenarios left
+93/100 scenarios left
+92/100 scenarios left
+91/100 scenarios left
+90/100 scenarios left
+89/100 scenarios left
+88/100 scenarios left
+87/100 scenarios left
+86/100 scenarios left
+85/100 scenarios left
+84/100 scenarios left
+83/100 scenarios left
+82/100 scenarios left
+81/100 scenarios left
+80/100 scenarios left
+79/100 scenarios left
+78/100 scenarios left
+77/100 scenarios left
+76/100 scenarios left
+75/100 scenarios left
+74/100 scenarios left
+73/100 scenarios left
+72/100 scenarios left
+71/100 scenarios left
+70/100 scenarios left
+69/100 scenarios left
+68/100 scenarios left
+67/100 scenarios left
+66/100 scenarios left
+65/100 scenarios left
+64/100 scenarios left
+63/100 scenarios left
+62/100 scenarios left
+61/100 scenarios left
+60/100 scenarios left
+59/100 scenarios left
+58/100 scenarios left
+57/100 scenarios left
+56/100 scenarios left
+55/100 scenarios left
+54/100 scenarios left
+53/100 scenarios left
+52/100 scenarios left
+51/100 scenarios left
+50/100 scenarios left
+49/100 scenarios left
+48/100 scenarios left
+47/100 scenarios left
+46/100 scenarios left
+45/100 scenarios left
+44/100 scenarios left
+43/100 scenarios left
+42/100 scenarios left
+41/100 scenarios left
+40/100 scenarios left
+39/100 scenarios left
+38/100 scenarios left
+37/100 scenarios left
+36/100 scenarios left
+35/100 scenarios left
+34/100 scenarios left
+33/100 scenarios left
+32/100 scenarios left
+31/100 scenarios left
+30/100 scenarios left
+29/100 scenarios left
+28/100 scenarios left
+27/100 scenarios left
+26/100 scenarios left
+25/100 scenarios left
+24/100 scenarios left
+23/100 scenarios left
+22/100 scenarios left
+21/100 scenarios left
+20/100 scenarios left
+19/100 scenarios left
+18/100 scenarios left
+17/100 scenarios left
+16/100 scenarios left
+15/100 scenarios left
+14/100 scenarios left
+13/100 scenarios left
+12/100 scenarios left
+11/100 scenarios left
+10/100 scenarios left
+9/100 scenarios left
+8/100 scenarios left
+7/100 scenarios left
+6/100 scenarios left
+5/100 scenarios left
+4/100 scenarios left
+3/100 scenarios left
+2/100 scenarios left
+1/100 scenarios left
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+success
+	roll:	1.0
+	pitch:	1.0
+	Va:	0.94
+	all:	0.93
+control_variation
+	all:	4.036433768358059
+rise_time
+	roll:	40.34939759036145
+	pitch:	44.204301075268816
+	Va:	84.33333333333333
+overshoot
+	roll:	0.2383153179666078
+	pitch:	0.3429373775327182
+	Va:	0.7121394956119289
+settling_time
+	roll:	182.69892473118279
+	pitch:	189.33333333333334
+	Va:	416.39784946236557
+	all:	444.39784946236557
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+100/100 scenarios left
+99/100 scenarios left
+98/100 scenarios left
+97/100 scenarios left
+96/100 scenarios left
+95/100 scenarios left
+94/100 scenarios left
+93/100 scenarios left
+92/100 scenarios left
+91/100 scenarios left
+90/100 scenarios left
+89/100 scenarios left
+88/100 scenarios left
+87/100 scenarios left
+86/100 scenarios left
+85/100 scenarios left
+84/100 scenarios left
+83/100 scenarios left
+82/100 scenarios left
+81/100 scenarios left
+80/100 scenarios left
+79/100 scenarios left
+78/100 scenarios left
+77/100 scenarios left
+76/100 scenarios left
+75/100 scenarios left
+74/100 scenarios left
+73/100 scenarios left
+72/100 scenarios left
+71/100 scenarios left
+70/100 scenarios left
+69/100 scenarios left
+68/100 scenarios left
+67/100 scenarios left
+66/100 scenarios left
+65/100 scenarios left
+64/100 scenarios left
+63/100 scenarios left
+62/100 scenarios left
+61/100 scenarios left
+60/100 scenarios left
+59/100 scenarios left
+58/100 scenarios left
+57/100 scenarios left
+56/100 scenarios left
+55/100 scenarios left
+54/100 scenarios left
+53/100 scenarios left
+52/100 scenarios left
+51/100 scenarios left
+50/100 scenarios left
+49/100 scenarios left
+48/100 scenarios left
+47/100 scenarios left
+46/100 scenarios left
+45/100 scenarios left
+44/100 scenarios left
+43/100 scenarios left
+42/100 scenarios left
+41/100 scenarios left
+40/100 scenarios left
+39/100 scenarios left
+38/100 scenarios left
+37/100 scenarios left
+36/100 scenarios left
+35/100 scenarios left
+34/100 scenarios left
+33/100 scenarios left
+32/100 scenarios left
+31/100 scenarios left
+30/100 scenarios left
+29/100 scenarios left
+28/100 scenarios left
+27/100 scenarios left
+26/100 scenarios left
+25/100 scenarios left
+24/100 scenarios left
+23/100 scenarios left
+22/100 scenarios left
+21/100 scenarios left
+20/100 scenarios left
+19/100 scenarios left
+18/100 scenarios left
+17/100 scenarios left
+16/100 scenarios left
+15/100 scenarios left
+14/100 scenarios left
+13/100 scenarios left
+12/100 scenarios left
+11/100 scenarios left
+10/100 scenarios left
+9/100 scenarios left
+8/100 scenarios left
+7/100 scenarios left
+6/100 scenarios left
+5/100 scenarios left
+4/100 scenarios left
+3/100 scenarios left
+2/100 scenarios left
+1/100 scenarios left
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+success
+	roll:	1.0
+	pitch:	0.97
+	Va:	0.84
+	all:	0.82
+control_variation
+	all:	3.9089904289916246
+rise_time
+	roll:	31.164383561643834
+	pitch:	55.96341463414634
+	Va:	65.62857142857143
+overshoot
+	roll:	0.3785338217254632
+	pitch:	0.4385422124534347
+	Va:	1.1924353050281595
+settling_time
+	roll:	202.7560975609756
+	pitch:	224.53658536585365
+	Va:	585.1463414634146
+	all:	625.5487804878048
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+100/100 scenarios left
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+99/100 scenarios left
+98/100 scenarios left
+97/100 scenarios left
+96/100 scenarios left
+95/100 scenarios left
+94/100 scenarios left
+93/100 scenarios left
+92/100 scenarios left
+91/100 scenarios left
+90/100 scenarios left
+89/100 scenarios left
+88/100 scenarios left
+87/100 scenarios left
+86/100 scenarios left
+85/100 scenarios left
+84/100 scenarios left
+83/100 scenarios left
+82/100 scenarios left
+81/100 scenarios left
+80/100 scenarios left
+79/100 scenarios left
+78/100 scenarios left
+77/100 scenarios left
+76/100 scenarios left
+75/100 scenarios left
+74/100 scenarios left
+73/100 scenarios left
+72/100 scenarios left
+71/100 scenarios left
+70/100 scenarios left
+69/100 scenarios left
+68/100 scenarios left
+67/100 scenarios left
+66/100 scenarios left
+65/100 scenarios left
+64/100 scenarios left
+63/100 scenarios left
+62/100 scenarios left
+61/100 scenarios left
+60/100 scenarios left
+59/100 scenarios left
+58/100 scenarios left
+57/100 scenarios left
+56/100 scenarios left
+55/100 scenarios left
+54/100 scenarios left
+53/100 scenarios left
+52/100 scenarios left
+51/100 scenarios left
+50/100 scenarios left
+49/100 scenarios left
+48/100 scenarios left
+47/100 scenarios left
+46/100 scenarios left
+45/100 scenarios left
+44/100 scenarios left
+43/100 scenarios left
+42/100 scenarios left
+41/100 scenarios left
+40/100 scenarios left
+39/100 scenarios left
+38/100 scenarios left
+37/100 scenarios left
+36/100 scenarios left
+35/100 scenarios left
+34/100 scenarios left
+33/100 scenarios left
+32/100 scenarios left
+31/100 scenarios left
+30/100 scenarios left
+29/100 scenarios left
+28/100 scenarios left
+27/100 scenarios left
+26/100 scenarios left
+25/100 scenarios left
+24/100 scenarios left
+23/100 scenarios left
+22/100 scenarios left
+21/100 scenarios left
+20/100 scenarios left
+19/100 scenarios left
+18/100 scenarios left
+17/100 scenarios left
+16/100 scenarios left
+15/100 scenarios left
+14/100 scenarios left
+13/100 scenarios left
+12/100 scenarios left
+11/100 scenarios left
+10/100 scenarios left
+9/100 scenarios left
+8/100 scenarios left
+7/100 scenarios left
+6/100 scenarios left
+5/100 scenarios left
+4/100 scenarios left
+3/100 scenarios left
+2/100 scenarios left
+1/100 scenarios left
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+success
+	roll:	0.97
+	pitch:	0.95
+	Va:	0.54
+	all:	0.54
+control_variation
+	all:	4.0556386076346325
+rise_time
+	roll:	37.76086956521739
+	pitch:	60.111111111111114
+	Va:	56.43478260869565
+overshoot
+	roll:	0.5469040471406896
+	pitch:	0.5273837200572825
+	Va:	1.980945909789981
+settling_time
+	roll:	215.05555555555554
+	pitch:	221.64814814814815
+	Va:	695.7222222222222
+	all:	723.7777777777778
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+100/100 scenarios left
+99/100 scenarios left
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+98/100 scenarios left
+97/100 scenarios left
+96/100 scenarios left
+95/100 scenarios left
+94/100 scenarios left
+93/100 scenarios left
+92/100 scenarios left
+91/100 scenarios left
+90/100 scenarios left
+89/100 scenarios left
+88/100 scenarios left
+87/100 scenarios left
+86/100 scenarios left
+85/100 scenarios left
+84/100 scenarios left
+83/100 scenarios left
+82/100 scenarios left
+81/100 scenarios left
+80/100 scenarios left
+79/100 scenarios left
+78/100 scenarios left
+77/100 scenarios left
+76/100 scenarios left
+75/100 scenarios left
+74/100 scenarios left
+73/100 scenarios left
+72/100 scenarios left
+71/100 scenarios left
+70/100 scenarios left
+69/100 scenarios left
+68/100 scenarios left
+67/100 scenarios left
+66/100 scenarios left
+65/100 scenarios left
+64/100 scenarios left
+63/100 scenarios left
+62/100 scenarios left
+61/100 scenarios left
+60/100 scenarios left
+59/100 scenarios left
+58/100 scenarios left
+57/100 scenarios left
+56/100 scenarios left
+55/100 scenarios left
+54/100 scenarios left
+53/100 scenarios left
+52/100 scenarios left
+51/100 scenarios left
+50/100 scenarios left
+49/100 scenarios left
+48/100 scenarios left
+47/100 scenarios left
+46/100 scenarios left
+45/100 scenarios left
+44/100 scenarios left
+43/100 scenarios left
+42/100 scenarios left
+41/100 scenarios left
+40/100 scenarios left
+39/100 scenarios left
+38/100 scenarios left
+37/100 scenarios left
+36/100 scenarios left
+35/100 scenarios left
+34/100 scenarios left
+33/100 scenarios left
+32/100 scenarios left
+31/100 scenarios left
+30/100 scenarios left
+29/100 scenarios left
+28/100 scenarios left
+27/100 scenarios left
+26/100 scenarios left
+25/100 scenarios left
+24/100 scenarios left
+23/100 scenarios left
+22/100 scenarios left
+21/100 scenarios left
+20/100 scenarios left
+19/100 scenarios left
+18/100 scenarios left
+17/100 scenarios left
+16/100 scenarios left
+15/100 scenarios left
+14/100 scenarios left
+13/100 scenarios left
+12/100 scenarios left
+11/100 scenarios left
+10/100 scenarios left
+9/100 scenarios left
+8/100 scenarios left
+7/100 scenarios left
+6/100 scenarios left
+5/100 scenarios left
+4/100 scenarios left
+3/100 scenarios left
+2/100 scenarios left
+1/100 scenarios left
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+success
+	roll:	0.38
+	pitch:	0.0
+	Va:	0.6
+	all:	0.0
+control_variation
+/home/codespace/rlproject/fixed-wing-gym/gym_fixed_wing/examples/evaluate_controller.py:38: RuntimeWarning: Mean of empty slice
+  v = np.nanmean([val if results["success"]["all"][i] else np.nan for i, val in enumerate(v)])
+	all:	nan
+rise_time
+	roll:	nan
+	pitch:	nan
+	Va:	nan
+overshoot
+	roll:	nan
+	pitch:	nan
+	Va:	nan
+settling_time
+	roll:	nan
+	pitch:	nan
+	Va:	nan
+	all:	nan
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+100/100 scenarios left
+99/100 scenarios left
+98/100 scenarios left
+97/100 scenarios left
+96/100 scenarios left
+95/100 scenarios left
+94/100 scenarios left
+93/100 scenarios left
+92/100 scenarios left
+91/100 scenarios left
+90/100 scenarios left
+89/100 scenarios left
+88/100 scenarios left
+87/100 scenarios left
+86/100 scenarios left
+85/100 scenarios left
+84/100 scenarios left
+83/100 scenarios left
+82/100 scenarios left
+81/100 scenarios left
+80/100 scenarios left
+79/100 scenarios left
+78/100 scenarios left
+77/100 scenarios left
+76/100 scenarios left
+75/100 scenarios left
+74/100 scenarios left
+73/100 scenarios left
+72/100 scenarios left
+71/100 scenarios left
+70/100 scenarios left
+69/100 scenarios left
+68/100 scenarios left
+67/100 scenarios left
+66/100 scenarios left
+65/100 scenarios left
+64/100 scenarios left
+63/100 scenarios left
+62/100 scenarios left
+61/100 scenarios left
+60/100 scenarios left
+59/100 scenarios left
+58/100 scenarios left
+57/100 scenarios left
+56/100 scenarios left
+55/100 scenarios left
+54/100 scenarios left
+53/100 scenarios left
+52/100 scenarios left
+51/100 scenarios left
+50/100 scenarios left
+49/100 scenarios left
+48/100 scenarios left
+47/100 scenarios left
+46/100 scenarios left
+45/100 scenarios left
+44/100 scenarios left
+43/100 scenarios left
+42/100 scenarios left
+41/100 scenarios left
+40/100 scenarios left
+39/100 scenarios left
+38/100 scenarios left
+37/100 scenarios left
+36/100 scenarios left
+35/100 scenarios left
+34/100 scenarios left
+33/100 scenarios left
+32/100 scenarios left
+31/100 scenarios left
+30/100 scenarios left
+29/100 scenarios left
+28/100 scenarios left
+27/100 scenarios left
+26/100 scenarios left
+25/100 scenarios left
+24/100 scenarios left
+23/100 scenarios left
+22/100 scenarios left
+21/100 scenarios left
+20/100 scenarios left
+19/100 scenarios left
+18/100 scenarios left
+17/100 scenarios left
+16/100 scenarios left
+15/100 scenarios left
+14/100 scenarios left
+13/100 scenarios left
+12/100 scenarios left
+11/100 scenarios left
+10/100 scenarios left
+9/100 scenarios left
+8/100 scenarios left
+7/100 scenarios left
+6/100 scenarios left
+5/100 scenarios left
+4/100 scenarios left
+3/100 scenarios left
+2/100 scenarios left
+1/100 scenarios left
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+success
+	roll:	0.44
+	pitch:	0.04
+	Va:	0.66
+	all:	0.0
+control_variation
+/home/codespace/rlproject/fixed-wing-gym/gym_fixed_wing/examples/evaluate_controller.py:38: RuntimeWarning: Mean of empty slice
+  v = np.nanmean([val if results["success"]["all"][i] else np.nan for i, val in enumerate(v)])
+	all:	nan
+rise_time
+	roll:	nan
+	pitch:	nan
+	Va:	nan
+overshoot
+	roll:	nan
+	pitch:	nan
+	Va:	nan
+settling_time
+	roll:	nan
+	pitch:	nan
+	Va:	nan
+	all:	nan
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+100/100 scenarios left
+99/100 scenarios left
+98/100 scenarios left
+97/100 scenarios left
+96/100 scenarios left
+95/100 scenarios left
+94/100 scenarios left
+93/100 scenarios left
+92/100 scenarios left
+91/100 scenarios left
+90/100 scenarios left
+89/100 scenarios left
+88/100 scenarios left
+87/100 scenarios left
+86/100 scenarios left
+85/100 scenarios left
+84/100 scenarios left
+83/100 scenarios left
+82/100 scenarios left
+81/100 scenarios left
+80/100 scenarios left
+79/100 scenarios left
+78/100 scenarios left
+77/100 scenarios left
+76/100 scenarios left
+75/100 scenarios left
+74/100 scenarios left
+73/100 scenarios left
+72/100 scenarios left
+71/100 scenarios left
+70/100 scenarios left
+69/100 scenarios left
+68/100 scenarios left
+67/100 scenarios left
+66/100 scenarios left
+65/100 scenarios left
+64/100 scenarios left
+63/100 scenarios left
+62/100 scenarios left
+61/100 scenarios left
+60/100 scenarios left
+59/100 scenarios left
+58/100 scenarios left
+57/100 scenarios left
+56/100 scenarios left
+55/100 scenarios left
+54/100 scenarios left
+53/100 scenarios left
+52/100 scenarios left
+51/100 scenarios left
+50/100 scenarios left
+49/100 scenarios left
+48/100 scenarios left
+47/100 scenarios left
+46/100 scenarios left
+45/100 scenarios left
+44/100 scenarios left
+43/100 scenarios left
+42/100 scenarios left
+41/100 scenarios left
+40/100 scenarios left
+39/100 scenarios left
+38/100 scenarios left
+37/100 scenarios left
+36/100 scenarios left
+35/100 scenarios left
+34/100 scenarios left
+33/100 scenarios left
+32/100 scenarios left
+31/100 scenarios left
+30/100 scenarios left
+29/100 scenarios left
+28/100 scenarios left
+27/100 scenarios left
+26/100 scenarios left
+25/100 scenarios left
+24/100 scenarios left
+23/100 scenarios left
+22/100 scenarios left
+21/100 scenarios left
+20/100 scenarios left
+19/100 scenarios left
+18/100 scenarios left
+17/100 scenarios left
+16/100 scenarios left
+15/100 scenarios left
+14/100 scenarios left
+13/100 scenarios left
+12/100 scenarios left
+11/100 scenarios left
+10/100 scenarios left
+9/100 scenarios left
+8/100 scenarios left
+7/100 scenarios left
+6/100 scenarios left
+5/100 scenarios left
+4/100 scenarios left
+3/100 scenarios left
+2/100 scenarios left
+1/100 scenarios left
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+success
+	roll:	0.45
+	pitch:	0.04
+	Va:	0.61
+	all:	0.0
+control_variation
+/home/codespace/rlproject/fixed-wing-gym/gym_fixed_wing/examples/evaluate_controller.py:38: RuntimeWarning: Mean of empty slice
+  v = np.nanmean([val if results["success"]["all"][i] else np.nan for i, val in enumerate(v)])
+	all:	nan
+rise_time
+	roll:	nan
+	pitch:	nan
+	Va:	nan
+overshoot
+	roll:	nan
+	pitch:	nan
+	Va:	nan
+settling_time
+	roll:	nan
+	pitch:	nan
+	Va:	nan
+	all:	nan
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+100/100 scenarios left
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+99/100 scenarios left
+98/100 scenarios left
+97/100 scenarios left
+96/100 scenarios left
+95/100 scenarios left
+94/100 scenarios left
+93/100 scenarios left
+92/100 scenarios left
+91/100 scenarios left
+90/100 scenarios left
+89/100 scenarios left
+88/100 scenarios left
+87/100 scenarios left
+86/100 scenarios left
+85/100 scenarios left
+84/100 scenarios left
+83/100 scenarios left
+82/100 scenarios left
+81/100 scenarios left
+80/100 scenarios left
+79/100 scenarios left
+78/100 scenarios left
+77/100 scenarios left
+76/100 scenarios left
+75/100 scenarios left
+74/100 scenarios left
+73/100 scenarios left
+72/100 scenarios left
+71/100 scenarios left
+70/100 scenarios left
+69/100 scenarios left
+68/100 scenarios left
+67/100 scenarios left
+66/100 scenarios left
+65/100 scenarios left
+64/100 scenarios left
+63/100 scenarios left
+62/100 scenarios left
+61/100 scenarios left
+60/100 scenarios left
+59/100 scenarios left
+58/100 scenarios left
+57/100 scenarios left
+56/100 scenarios left
+55/100 scenarios left
+54/100 scenarios left
+53/100 scenarios left
+52/100 scenarios left
+51/100 scenarios left
+50/100 scenarios left
+49/100 scenarios left
+48/100 scenarios left
+47/100 scenarios left
+46/100 scenarios left
+45/100 scenarios left
+44/100 scenarios left
+43/100 scenarios left
+42/100 scenarios left
+41/100 scenarios left
+40/100 scenarios left
+39/100 scenarios left
+38/100 scenarios left
+37/100 scenarios left
+36/100 scenarios left
+35/100 scenarios left
+34/100 scenarios left
+33/100 scenarios left
+32/100 scenarios left
+31/100 scenarios left
+30/100 scenarios left
+29/100 scenarios left
+28/100 scenarios left
+27/100 scenarios left
+26/100 scenarios left
+25/100 scenarios left
+24/100 scenarios left
+23/100 scenarios left
+22/100 scenarios left
+21/100 scenarios left
+20/100 scenarios left
+19/100 scenarios left
+18/100 scenarios left
+17/100 scenarios left
+16/100 scenarios left
+15/100 scenarios left
+14/100 scenarios left
+13/100 scenarios left
+12/100 scenarios left
+11/100 scenarios left
+10/100 scenarios left
+9/100 scenarios left
+8/100 scenarios left
+7/100 scenarios left
+6/100 scenarios left
+5/100 scenarios left
+4/100 scenarios left
+3/100 scenarios left
+2/100 scenarios left
+1/100 scenarios left
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+success
+	roll:	0.52
+	pitch:	0.03
+	Va:	0.57
+	all:	0.0
+control_variation
+/home/codespace/rlproject/fixed-wing-gym/gym_fixed_wing/examples/evaluate_controller.py:38: RuntimeWarning: Mean of empty slice
+  v = np.nanmean([val if results["success"]["all"][i] else np.nan for i, val in enumerate(v)])
+	all:	nan
+rise_time
+	roll:	nan
+	pitch:	nan
+	Va:	nan
+overshoot
+	roll:	nan
+	pitch:	nan
+	Va:	nan
+settling_time
+	roll:	nan
+	pitch:	nan
+	Va:	nan
+	all:	nan
+[RUN 3.22M] cnn_seed_0_322m | noise_0.0x | turb=none
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[RUN 3.22M] cnn_seed_0_322m | noise_0.5x | turb=none
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[RUN 3.22M] cnn_seed_0_322m | noise_1.0x | turb=none
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[RUN 3.22M] cnn_seed_0_322m | noise_2.0x | turb=none
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[RUN 3.22M] cnn_seed_0_322m | noise_0.0x | turb=moderate
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[RUN 3.22M] cnn_seed_0_322m | noise_0.5x | turb=moderate
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+[RUN 3.22M] cnn_seed_0_322m | noise_0.5x | turb=moderate
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/common/misc_util.py:26: The name tf.set_random_seed is deprecated. Please use tf.compat.v1.set_random_seed instead.
+
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/common/tf_util.py:191: The name tf.ConfigProto is deprecated. Please use tf.compat.v1.ConfigProto instead.
+
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/common/tf_util.py:200: The name tf.Session is deprecated. Please use tf.compat.v1.Session instead.
+
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/common/policies.py:180: The name tf.variable_scope is deprecated. Please use tf.compat.v1.variable_scope instead.
+
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/common/input.py:25: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/common/tf_layers.py:103: The name tf.get_variable is deprecated. Please use tf.compat.v1.get_variable instead.
+
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/common/distributions.py:452: The name tf.random_normal is deprecated. Please use tf.random.normal instead.
+
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/ppo2/ppo2.py:195: The name tf.summary.scalar is deprecated. Please use tf.compat.v1.summary.scalar instead.
+
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/ppo2/ppo2.py:203: The name tf.trainable_variables is deprecated. Please use tf.compat.v1.trainable_variables instead.
+
+WARNING:tensorflow:From /opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/tensorflow_core/python/ops/math_grad.py:1424: where (from tensorflow.python.ops.array_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use tf.where in 2.0, which has the same broadcast rule as np.where
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/ppo2/ppo2.py:211: The name tf.train.AdamOptimizer is deprecated. Please use tf.compat.v1.train.AdamOptimizer instead.
+
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/ppo2/ppo2.py:245: The name tf.global_variables_initializer is deprecated. Please use tf.compat.v1.global_variables_initializer instead.
+
+WARNING:tensorflow:From /home/codespace/rlproject/stable-baselines/stable_baselines/ppo2/ppo2.py:247: The name tf.summary.merge_all is deprecated. Please use tf.compat.v1.summary.merge_all instead.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[RUN 3.22M] cnn_seed_0_322m | noise_1.0x | turb=moderate
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[RUN 3.22M] cnn_seed_0_322m | noise_2.0x | turb=moderate
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[RUN 3.22M] cnn_seed_0_322m | delay_0steps | turb=none
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[RUN 3.22M] cnn_seed_0_322m | delay_2steps | turb=none
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[RUN 3.22M] cnn_seed_0_322m | delay_5steps | turb=none
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[RUN 3.22M] cnn_seed_0_322m | delay_10steps | turb=none
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[RUN 3.22M] cnn_seed_0_322m | delay_0steps | turb=moderate
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[RUN 3.22M] cnn_seed_0_322m | delay_2steps | turb=moderate
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[RUN 3.22M] cnn_seed_0_322m | delay_5steps | turb=moderate
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[RUN 3.22M] cnn_seed_0_322m | delay_10steps | turb=moderate
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[RUN 3.22M] cnn_seed_0_322m | aero_0pct | turb=none
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[RUN 3.22M] cnn_seed_0_322m | aero_10pct | turb=none
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[RUN 3.22M] cnn_seed_0_322m | aero_20pct | turb=none
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[RUN 3.22M] cnn_seed_0_322m | aero_30pct | turb=none
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[RUN 3.22M] cnn_seed_0_322m | aero_0pct | turb=moderate
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[RUN 3.22M] cnn_seed_0_322m | aero_10pct | turb=moderate
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[RUN 3.22M] cnn_seed_0_322m | aero_20pct | turb=moderate
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+[RUN 3.22M] cnn_seed_0_322m | aero_20pct | turb=moderate
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+[RUN 3.22M] cnn_seed_0_322m | aero_30pct | turb=moderate
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+[RUN 3.22M] cnn_seed_0_322m | aero_30pct | turb=moderate
+Loading a model without an environment, this model cannot be trained until it has a valid environment.
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+/opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/gym/logger.py:30: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  warnings.warn(colorize('%s: %s'%('WARN', msg % args), 'yellow'))
+========================================================================================
+              2.0M -> 3.22M ABLATION STUDY SUMMARY (SEED 0 & SEED 1)                    
+========================================================================================
+
+1) TRAINING PROGRESSION AUDIT
+Controller           | Steps      | CurrLvl  | None    | Light   | Mod     | Severe  | CV (None)
+--------------------------------------------------------------------------------------------
+cnn_seed_0 (2.0M)    | 1999878    | 1.00     |  96.0% |  97.0% |  91.0% |  79.0% | 4.214
+cnn_seed_0_322m      | 3217926    | 1.00     |  92.0% |  93.0% |  82.0% |  54.0% | 4.072
+--------------------------------------------------------------------------------------------
+cnn_seed_1 (2.0M)    | 1999878    | 0.25     |   0.0% |   0.0% |   0.0% |   0.0% | nan
+cnn_seed_1_322m      | 3217926    | 0.25     |   0.0% |   0.0% |   0.0% |   0.0% | nan
+--------------------------------------------------------------------------------------------
+
+=== SWEEP: NOISE | TURB: NONE ===
+Level           | Author 3.22M      | Seed0 (2.0M)      | Seed0 (3.22M)    
+---------------------------------------------------------------------------
+noise_0.0x      | 100.0% /  0.64   |  96.0% /  4.21   |  92.0% /  4.07  
+noise_0.5x      | 100.0% /  2.57   |  95.0% /  4.24   |  92.0% /  4.12  
+noise_1.0x      | 100.0% /  4.70   |  95.0% /  4.32   |  92.0% /  4.22  
+noise_2.0x      |  99.0% /  8.49   |  95.0% /  4.68   |  91.0% /  4.73  
+
+=== SWEEP: NOISE | TURB: MODERATE ===
+Level           | Author 3.22M      | Seed0 (2.0M)      | Seed0 (3.22M)    
+---------------------------------------------------------------------------
+noise_0.0x      | 100.0% /  0.82   |  91.0% /  4.07   |  82.0% /  3.91  
+noise_0.5x      | 100.0% /  2.46   |  90.0% /  4.07   |  80.0% /  4.00  
+noise_1.0x      |  98.0% /  4.44   |  90.0% /  4.18   |  79.0% /  4.21  
+noise_2.0x      |  97.0% /  8.00   |  91.0% /  4.56   |  80.0% /  4.65  
+
+=== SWEEP: DELAY | TURB: NONE ===
+Level           | Author 3.22M      | Seed0 (2.0M)      | Seed0 (3.22M)    
+---------------------------------------------------------------------------
+delay_0steps    | 100.0% /  0.64   |  96.0% /  4.21   |  92.0% /  4.07  
+delay_2steps    |  96.0% /  1.79   |  91.0% /  2.84   |  91.0% /  2.77  
+delay_5steps    |  30.0% /  1.52   |  53.0% /  1.85   |  42.0% /  1.87  
+delay_10steps   |   0.0% /   nan   |   1.0% /  1.53   |   0.0% /   nan  
+
+=== SWEEP: DELAY | TURB: MODERATE ===
+Level           | Author 3.22M      | Seed0 (2.0M)      | Seed0 (3.22M)    
+---------------------------------------------------------------------------
+delay_0steps    | 100.0% /  0.82   |  91.0% /  4.07   |  82.0% /  3.91  
+delay_2steps    |  95.0% /  1.61   |  77.0% /  2.75   |  74.0% /  2.70  
+delay_5steps    |  31.0% /  1.37   |  42.0% /  1.89   |  31.0% /  1.88  
+delay_10steps   |   1.0% /  0.95   |   1.0% /  1.53   |   0.0% /   nan  
+
+=== SWEEP: AERO | TURB: NONE ===
+Level           | Author 3.22M      | Seed0 (2.0M)      | Seed0 (3.22M)    
+---------------------------------------------------------------------------
+aero_0pct       | 100.0% /  0.64   |  96.0% /  4.21   |  92.0% /  4.07  
+aero_10pct      | 100.0% /  0.64   |  94.0% /  4.24   |  91.0% /  4.07  
+aero_20pct      | 100.0% /  0.64   |  94.0% /  4.23   |  91.0% /  4.10  
+aero_30pct      |  98.0% /  0.65   |  91.0% /  4.25   |  87.0% /  4.13  
+
+=== SWEEP: AERO | TURB: MODERATE ===
+Level           | Author 3.22M      | Seed0 (2.0M)      | Seed0 (3.22M)    
+---------------------------------------------------------------------------
+aero_0pct       | 100.0% /  0.82   |  91.0% /  4.07   |  82.0% /  3.91  
+aero_10pct      | 100.0% /  0.84   |  90.0% /  4.08   |  84.0% /  3.97  
+aero_20pct      |  98.0% /  0.86   |  82.0% /  4.12   |  81.0% /  3.99  
+aero_30pct      |  96.0% /  0.87   |  80.0% /  4.20   |  73.0% /  4.06  
+
+WARNING:tensorflow:From /opt/conda/envs/fw37_cnn/lib/python3.7/site-packages/tensorflow_core/python/summary/summary_iterator.py:68: tf_record_iterator (from tensorflow.python.lib.io.tf_record) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use eager execution and: 
+`tf.data.TFRecordDataset(path)`
+========================================================================================
+              2.0M -> 3.22M ABLATION STUDY SUMMARY (SEED 0 & SEED 1)                    
+========================================================================================
+
+1) TRAINING PROGRESSION AUDIT
+Controller           | Steps      | CurrLvl  | None    | Light   | Mod     | Severe  | CV (None)
+--------------------------------------------------------------------------------------------
+cnn_seed_0 (2.0M)    | 1999878    | 1.00     |  96.0% |  97.0% |  91.0% |  79.0% | 4.214
+cnn_seed_0_322m      | 3217926    | 1.00     |  92.0% |  93.0% |  82.0% |  54.0% | 4.072
+--------------------------------------------------------------------------------------------
+cnn_seed_1 (2.0M)    | 1999878    | 0.25     |   0.0% |   0.0% |   0.0% |   0.0% | nan
+cnn_seed_1_322m      | 3217926    | 0.25     |   0.0% |   0.0% |   0.0% |   0.0% | nan
+--------------------------------------------------------------------------------------------
+
+=== SWEEP: NOISE | TURB: NONE ===
+Level           | Author 3.22M      | Seed0 (2.0M)      | Seed0 (3.22M)    
+---------------------------------------------------------------------------
+noise_0.0x      | 100.0% /  0.64   |  96.0% /  4.21   |  92.0% /  4.07  
+noise_0.5x      | 100.0% /  2.57   |  95.0% /  4.24   |  92.0% /  4.12  
+noise_1.0x      | 100.0% /  4.70   |  95.0% /  4.32   |  92.0% /  4.22  
+noise_2.0x      |  99.0% /  8.49   |  95.0% /  4.68   |  91.0% /  4.73  
+
+=== SWEEP: NOISE | TURB: MODERATE ===
+Level           | Author 3.22M      | Seed0 (2.0M)      | Seed0 (3.22M)    
+---------------------------------------------------------------------------
+noise_0.0x      | 100.0% /  0.82   |  91.0% /  4.07   |  82.0% /  3.91  
+noise_0.5x      | 100.0% /  2.46   |  90.0% /  4.07   |  80.0% /  4.00  
+noise_1.0x      |  98.0% /  4.44   |  90.0% /  4.18   |  79.0% /  4.21  
+noise_2.0x      |  97.0% /  8.00   |  91.0% /  4.56   |  80.0% /  4.65  
+
+=== SWEEP: DELAY | TURB: NONE ===
+Level           | Author 3.22M      | Seed0 (2.0M)      | Seed0 (3.22M)    
+---------------------------------------------------------------------------
+delay_0steps    | 100.0% /  0.64   |  96.0% /  4.21   |  92.0% /  4.07  
+delay_2steps    |  96.0% /  1.79   |  91.0% /  2.84   |  91.0% /  2.77  
+delay_5steps    |  30.0% /  1.52   |  53.0% /  1.85   |  42.0% /  1.87  
+delay_10steps   |   0.0% /   nan   |   1.0% /  1.53   |   0.0% /   nan  
+
+=== SWEEP: DELAY | TURB: MODERATE ===
+Level           | Author 3.22M      | Seed0 (2.0M)      | Seed0 (3.22M)    
+---------------------------------------------------------------------------
+delay_0steps    | 100.0% /  0.82   |  91.0% /  4.07   |  82.0% /  3.91  
+delay_2steps    |  95.0% /  1.61   |  77.0% /  2.75   |  74.0% /  2.70  
+delay_5steps    |  31.0% /  1.37   |  42.0% /  1.89   |  31.0% /  1.88  
+delay_10steps   |   1.0% /  0.95   |   1.0% /  1.53   |   0.0% /   nan  
+
+=== SWEEP: AERO | TURB: NONE ===
+Level           | Author 3.22M      | Seed0 (2.0M)      | Seed0 (3.22M)    
+---------------------------------------------------------------------------
+aero_0pct       | 100.0% /  0.64   |  96.0% /  4.21   |  92.0% /  4.07  
+aero_10pct      | 100.0% /  0.64   |  94.0% /  4.24   |  91.0% /  4.07  
+aero_20pct      | 100.0% /  0.64   |  94.0% /  4.23   |  91.0% /  4.10  
+aero_30pct      |  98.0% /  0.65   |  91.0% /  4.25   |  87.0% /  4.13  
+
+=== SWEEP: AERO | TURB: MODERATE ===
+Level           | Author 3.22M      | Seed0 (2.0M)      | Seed0 (3.22M)    
+---------------------------------------------------------------------------
+aero_0pct       | 100.0% /  0.82   |  91.0% /  4.07   |  82.0% /  3.91  
+aero_10pct      | 100.0% /  0.84   |  90.0% /  4.08   |  84.0% /  3.97  
+aero_20pct      |  98.0% /  0.86   |  82.0% /  4.12   |  81.0% /  3.99  
+aero_30pct      |  96.0% /  0.87   |  80.0% /  4.20   |  73.0% /  4.06  
+
+[SAVED] All ablation_322m plots generated.
+[SAVED] All ablation_322m plots generated.
