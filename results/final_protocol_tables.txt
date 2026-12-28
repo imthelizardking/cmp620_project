@@ -1,0 +1,132 @@
+================================================================================
+PART 1A: PRIMARY TABLE III CELL-BY-CELL VALIDATION (5 CNN SEEDS & PID vs PAPER)
+================================================================================
+
+--- TURBULENCE: NONE ---
+  Per-seed All-State Succ (%): [96.0, 0.0, 0.0, 76.0, 0.0]
+  Per-seed Roll Succ (%)     : [100.0, 52.0, 39.0, 91.0, 13.0]
+  Per-seed Pitch Succ (%)    : [99.0, 1.0, 3.0, 92.0, 0.0]
+  Per-seed Va Succ (%)       : [96.0, 57.0, 57.0, 100.0, 38.0]
+  Succ-roll  | Paper=100.0% | 5Seed= 59.0+/-36.3 (95%CI [  13.9, 104.1], n=5) | Diff= -41.0pp | Abs<=5pp:False | InCI:True || PID Paper=100.0%, Ours=100.0% (Diff= +0.0pp)
+  Succ-pitch | Paper=100.0% | 5Seed= 39.0+/-51.6 (95%CI [ -25.1, 103.1], n=5) | Diff= -61.0pp | Abs<=5pp:False | InCI:True || PID Paper=100.0%, Ours=100.0% (Diff= +0.0pp)
+  Succ-Va    | Paper=100.0% | 5Seed= 69.6+/-27.1 (95%CI [  36.0, 103.2], n=5) | Diff= -30.4pp | Abs<=5pp:False | InCI:True || PID Paper= 98.0%, Ours=100.0% (Diff= +2.0pp)
+  Succ-all   | Paper=100.0% | 5Seed= 34.4+/-47.6 (95%CI [ -24.7,  93.5], n=5) | Diff= -65.6pp | Abs<=5pp:False | InCI:False || PID Paper= 98.0%, Ours=100.0% (Diff= +2.0pp)
+  Rise-roll  | Paper= 0.265s | ValidSeeds(n=2)= 1.222+/-0.089 (CI [  0.424,  2.020]) | Diff=+0.957 (+361.2%) | Rel<=30%:False | InCI:False || PID Paper= 1.344, Ours= 1.337 ( -0.6%)
+  Rise-pitch | Paper= 0.661s | ValidSeeds(n=2)= 0.496+/-0.075 (CI [ -0.177,  1.168]) | Diff=-0.165 ( -25.0%) | Rel<=30%:True | InCI:True || PID Paper= 0.228, Ours= 0.226 ( -0.9%)
+  Rise-Va    | Paper= 0.825s | ValidSeeds(n=2)= 1.020+/-0.565 (CI [ -4.057,  6.096]) | Diff=+0.195 ( +23.6%) | Rel<=30%:True | InCI:True || PID Paper= 0.962, Ours= 1.015 ( +5.5%)
+  Settle-roll  | Paper= 1.584s | ValidSeeds(n=2)= 2.349+/-0.559 (CI [ -2.677,  7.375]) | Diff=+0.765 ( +48.3%) | Rel<=30%:False | InCI:True || PID Paper= 2.050, Ours= 2.017 ( -1.6%)
+  Settle-pitch | Paper= 1.663s | ValidSeeds(n=2)= 2.307+/-0.815 (CI [ -5.012,  9.627]) | Diff=+0.644 ( +38.7%) | Rel<=30%:False | InCI:True || PID Paper= 1.364, Ours= 1.294 ( -5.2%)
+  Settle-Va    | Paper= 2.798s | ValidSeeds(n=2)= 3.473+/-0.621 (CI [ -2.104,  9.050]) | Diff=+0.675 ( +24.1%) | Rel<=30%:True | InCI:True || PID Paper= 2.198, Ours= 2.202 ( +0.2%)
+  OS-roll  | Paper=21.000% | ValidSeeds(n=2)=10.819+/-3.241 (CI [-18.304, 39.943]) | Diff=-10.181 ( -48.5%) | Diagnostic(no_time_tol) || PID Paper=35.000, Ours= 3.492 (-90.0%)
+  OS-pitch | Paper=31.000% | ValidSeeds(n=2)=35.921+/-19.963 (CI [-143.437,215.278]) | Diff=+4.921 ( +15.9%) | Diagnostic(no_time_tol) || PID Paper=17.000, Ours= 9.608 (-43.5%)
+  OS-Va    | Paper=24.000% | ValidSeeds(n=2)=51.809+/-33.387 (CI [-248.161,351.779]) | Diff=+27.809 (+115.9%) | Diagnostic(no_time_tol) || PID Paper= 4.000, Ours=28.925 (+623.1%)
+  CV-all     | Paper= 0.517  | ValidSeeds(n=2)= 3.481+/-1.036 (CI [ -5.827, 12.789]) | Diff=+2.964 (+573.3%) | Diagnostic || PID Paper= 0.199, Ours= 0.282 (+41.9%)
+
+--- TURBULENCE: LIGHT ---
+  Per-seed All-State Succ (%): [97.0, 0.0, 0.0, 76.0, 0.0]
+  Per-seed Roll Succ (%)     : [100.0, 55.0, 51.0, 95.0, 18.0]
+  Per-seed Pitch Succ (%)    : [98.0, 5.0, 2.0, 96.0, 1.0]
+  Per-seed Va Succ (%)       : [97.0, 63.0, 60.0, 99.0, 51.0]
+  Succ-roll  | Paper=100.0% | 5Seed= 63.8+/-34.0 (95%CI [  21.6, 106.0], n=5) | Diff= -36.2pp | Abs<=5pp:False | InCI:True || PID Paper=100.0%, Ours=100.0% (Diff= +0.0pp)
+  Succ-pitch | Paper=100.0% | 5Seed= 40.4+/-51.7 (95%CI [ -23.8, 104.6], n=5) | Diff= -59.6pp | Abs<=5pp:False | InCI:True || PID Paper=100.0%, Ours=100.0% (Diff= +0.0pp)
+  Succ-Va    | Paper=100.0% | 5Seed= 74.0+/-22.4 (95%CI [  46.2, 101.8], n=5) | Diff= -26.0pp | Abs<=5pp:False | InCI:True || PID Paper= 99.0%, Ours=100.0% (Diff= +1.0pp)
+  Succ-all   | Paper=100.0% | 5Seed= 34.6+/-48.0 (95%CI [ -24.9,  94.1], n=5) | Diff= -65.4pp | Abs<=5pp:False | InCI:False || PID Paper= 99.0%, Ours=100.0% (Diff= +1.0pp)
+  Rise-roll  | Paper= 0.210s | ValidSeeds(n=2)= 1.069+/-0.050 (CI [  0.624,  1.514]) | Diff=+0.859 (+409.1%) | Rel<=30%:False | InCI:False || PID Paper= 1.081, Ours= 1.132 ( +4.7%)
+  Rise-pitch | Paper= 0.773s | ValidSeeds(n=2)= 0.541+/-0.112 (CI [ -0.465,  1.548]) | Diff=-0.232 ( -30.0%) | Rel<=30%:True | InCI:True || PID Paper= 0.294, Ours= 0.291 ( -1.0%)
+  Rise-Va    | Paper= 0.744s | ValidSeeds(n=2)= 1.043+/-0.433 (CI [ -2.846,  4.932]) | Diff=+0.299 ( +40.2%) | Rel<=30%:False | InCI:True || PID Paper= 0.863, Ours= 0.966 (+12.0%)
+  Settle-roll  | Paper= 1.676s | ValidSeeds(n=2)= 2.563+/-0.759 (CI [ -4.252,  9.379]) | Diff=+0.887 ( +52.9%) | Rel<=30%:False | InCI:True || PID Paper= 2.057, Ours= 2.002 ( -2.6%)
+  Settle-pitch | Paper= 2.738s | ValidSeeds(n=2)= 2.460+/-0.869 (CI [ -5.347, 10.266]) | Diff=-0.278 ( -10.2%) | Rel<=30%:True | InCI:True || PID Paper= 1.638, Ours= 1.364 (-16.8%)
+  Settle-Va    | Paper= 1.806s | ValidSeeds(n=2)= 3.936+/-0.418 (CI [  0.182,  7.690]) | Diff=+2.130 (+117.9%) | Rel<=30%:False | InCI:True || PID Paper= 2.369, Ours= 2.246 ( -5.2%)
+  OS-roll  | Paper=33.000% | ValidSeeds(n=2)=13.887+/-4.861 (CI [-29.789, 57.564]) | Diff=-19.113 ( -57.9%) | Diagnostic(no_time_tol) || PID Paper=20.000, Ours= 6.834 (-65.8%)
+  OS-pitch | Paper=28.000% | ValidSeeds(n=2)=35.039+/-17.300 (CI [-120.397,190.474]) | Diff=+7.039 ( +25.1%) | Diagnostic(no_time_tol) || PID Paper=43.000, Ours=10.796 (-74.9%)
+  OS-Va    | Paper=36.000% | ValidSeeds(n=2)=82.085+/-33.532 (CI [-219.191,383.361]) | Diff=+46.085 (+128.0%) | Diagnostic(no_time_tol) || PID Paper= 6.000, Ours=38.249 (+537.5%)
+  CV-all     | Paper= 0.748  | ValidSeeds(n=2)= 3.494+/-1.001 (CI [ -5.500, 12.488]) | Diff=+2.746 (+367.1%) | Diagnostic || PID Paper= 0.457, Ours= 0.473 ( +3.6%)
+
+--- TURBULENCE: MODERATE ---
+  Per-seed All-State Succ (%): [91.0, 0.0, 0.0, 71.0, 0.0]
+  Per-seed Roll Succ (%)     : [100.0, 51.0, 47.0, 98.0, 16.0]
+  Per-seed Pitch Succ (%)    : [98.0, 2.0, 1.0, 94.0, 1.0]
+  Per-seed Va Succ (%)       : [92.0, 57.0, 45.0, 91.0, 41.0]
+  Succ-roll  | Paper=100.0% | 5Seed= 62.4+/-36.1 (95%CI [  17.6, 107.2], n=5) | Diff= -37.6pp | Abs<=5pp:False | InCI:True || PID Paper=100.0%, Ours=100.0% (Diff= +0.0pp)
+  Succ-pitch | Paper=100.0% | 5Seed= 39.2+/-51.9 (95%CI [ -25.2, 103.6], n=5) | Diff= -60.8pp | Abs<=5pp:False | InCI:True || PID Paper= 93.0%, Ours= 98.0% (Diff= +5.0pp)
+  Succ-Va    | Paper= 98.0% | 5Seed= 65.2+/-24.7 (95%CI [  34.5,  95.9], n=5) | Diff= -32.8pp | Abs<=5pp:False | InCI:False || PID Paper= 90.0%, Ours= 97.0% (Diff= +7.0pp)
+  Succ-all   | Paper= 98.0% | 5Seed= 32.4+/-44.9 (95%CI [ -23.4,  88.2], n=5) | Diff= -65.6pp | Abs<=5pp:False | InCI:False || PID Paper= 87.0%, Ours= 93.0% (Diff= +6.0pp)
+  Rise-roll  | Paper= 0.192s | ValidSeeds(n=2)= 0.874+/-0.051 (CI [  0.420,  1.328]) | Diff=+0.682 (+355.1%) | Rel<=30%:False | InCI:False || PID Paper= 0.793, Ours= 0.835 ( +5.4%)
+  Rise-pitch | Paper= 1.474s | ValidSeeds(n=2)= 0.777+/-0.051 (CI [  0.318,  1.236]) | Diff=-0.697 ( -47.3%) | Rel<=30%:False | InCI:False || PID Paper= 0.525, Ours= 0.407 (-22.5%)
+  Rise-Va    | Paper= 0.934s | ValidSeeds(n=2)= 0.874+/-0.546 (CI [ -4.036,  5.784]) | Diff=-0.060 (  -6.4%) | Rel<=30%:True | InCI:True || PID Paper= 0.864, Ours= 0.739 (-14.5%)
+  Settle-roll  | Paper= 2.167s | ValidSeeds(n=2)= 2.811+/-0.941 (CI [ -5.641, 11.264]) | Diff=+0.644 ( +29.7%) | Rel<=30%:True | InCI:True || PID Paper= 2.764, Ours= 2.130 (-22.9%)
+  Settle-pitch | Paper= 2.438s | ValidSeeds(n=2)= 3.286+/-1.465 (CI [ -9.881, 16.453]) | Diff=+0.848 ( +34.8%) | Rel<=30%:False | InCI:True || PID Paper= 2.563, Ours= 1.674 (-34.7%)
+  Settle-Va    | Paper= 4.085s | ValidSeeds(n=2)= 5.195+/-0.029 (CI [  4.933,  5.457]) | Diff=+1.110 ( +27.2%) | Rel<=30%:True | InCI:False || PID Paper= 3.460, Ours= 2.919 (-15.6%)
+  OS-roll  | Paper=54.000% | ValidSeeds(n=2)=28.958+/-10.844 (CI [-68.474,126.390]) | Diff=-25.042 ( -46.4%) | Diagnostic(no_time_tol) || PID Paper=35.000, Ours=22.013 (-37.1%)
+  OS-pitch | Paper=74.000% | ValidSeeds(n=2)=44.257+/-16.216 (CI [-101.437,189.952]) | Diff=-29.743 ( -40.2%) | Diagnostic(no_time_tol) || PID Paper=34.000, Ours=22.247 (-34.6%)
+  OS-Va    | Paper=54.000% | ValidSeeds(n=2)=103.339+/-36.211 (CI [-222.005,428.682]) | Diff=+49.339 ( +91.4%) | Diagnostic(no_time_tol) || PID Paper=70.000, Ours=81.648 (+16.6%)
+  CV-all     | Paper= 0.913  | ValidSeeds(n=2)= 3.363+/-0.993 (CI [ -5.556, 12.283]) | Diff=+2.450 (+268.4%) | Diagnostic || PID Paper= 0.781, Ours= 0.703 (-10.0%)
+
+--- TURBULENCE: SEVERE ---
+  Per-seed All-State Succ (%): [79.0, 0.0, 0.0, 66.0, 0.0]
+  Per-seed Roll Succ (%)     : [100.0, 48.0, 42.0, 98.0, 24.0]
+  Per-seed Pitch Succ (%)    : [96.0, 2.0, 0.0, 97.0, 1.0]
+  Per-seed Va Succ (%)       : [79.0, 47.0, 54.0, 80.0, 26.0]
+  Succ-roll  | Paper=100.0% | 5Seed= 62.4+/-34.6 (95%CI [  19.5, 105.3], n=5) | Diff= -37.6pp | Abs<=5pp:False | InCI:True || PID Paper= 99.0%, Ours= 98.0% (Diff= -1.0pp)
+  Succ-pitch | Paper=100.0% | 5Seed= 39.2+/-52.3 (95%CI [ -25.8, 104.2], n=5) | Diff= -60.8pp | Abs<=5pp:False | InCI:True || PID Paper= 96.0%, Ours= 98.0% (Diff= +2.0pp)
+  Succ-Va    | Paper= 92.0% | 5Seed= 57.2+/-22.8 (95%CI [  28.9,  85.5], n=5) | Diff= -34.8pp | Abs<=5pp:False | InCI:False || PID Paper= 87.0%, Ours= 94.0% (Diff= +7.0pp)
+  Succ-all   | Paper= 92.0% | 5Seed= 29.0+/-40.0 (95%CI [ -20.6,  78.6], n=5) | Diff= -63.0pp | Abs<=5pp:False | InCI:False || PID Paper= 86.0%, Ours= 83.0% (Diff= -3.0pp)
+  Rise-roll  | Paper= 0.166s | ValidSeeds(n=2)= 0.848+/-0.064 (CI [  0.273,  1.423]) | Diff=+0.682 (+411.0%) | Rel<=30%:False | InCI:False || PID Paper= 0.630, Ours= 0.683 ( +8.3%)
+  Rise-pitch | Paper= 1.792s | ValidSeeds(n=2)= 1.044+/-0.088 (CI [  0.253,  1.835]) | Diff=-0.748 ( -41.7%) | Rel<=30%:False | InCI:True || PID Paper= 0.945, Ours= 0.553 (-41.5%)
+  Rise-Va    | Paper= 1.585s | ValidSeeds(n=2)= 0.617+/-0.213 (CI [ -1.299,  2.533]) | Diff=-0.968 ( -61.1%) | Rel<=30%:False | InCI:True || PID Paper= 1.343, Ours= 0.642 (-52.2%)
+  Settle-roll  | Paper= 2.903s | ValidSeeds(n=2)= 3.166+/-0.986 (CI [ -5.693, 12.025]) | Diff=+0.263 (  +9.1%) | Rel<=30%:True | InCI:True || PID Paper= 3.576, Ours= 2.462 (-31.1%)
+  Settle-pitch | Paper= 7.049s | ValidSeeds(n=2)= 4.302+/-2.232 (CI [-15.751, 24.355]) | Diff=-2.747 ( -39.0%) | Rel<=30%:False | InCI:True || PID Paper= 5.256, Ours= 2.540 (-51.7%)
+  Settle-Va    | Paper= 3.280s | ValidSeeds(n=2)= 7.175+/-0.323 (CI [  4.275, 10.075]) | Diff=+3.895 (+118.8%) | Rel<=30%:False | InCI:False || PID Paper= 5.470, Ours= 4.267 (-22.0%)
+  OS-roll  | Paper=156.000% | ValidSeeds(n=2)=57.209+/-6.794 (CI [ -3.834,118.252]) | Diff=-98.791 ( -63.3%) | Diagnostic(no_time_tol) || PID Paper=80.000, Ours=63.635 (-20.5%)
+  OS-pitch | Paper=93.000% | ValidSeeds(n=2)=59.704+/-22.595 (CI [-143.306,262.715]) | Diff=-33.296 ( -35.8%) | Diagnostic(no_time_tol) || PID Paper=92.000, Ours=50.561 (-45.0%)
+  OS-Va    | Paper=122.000% | ValidSeeds(n=2)=233.997+/-4.217 (CI [196.104,271.890]) | Diff=+111.997 ( +91.8%) | Diagnostic(no_time_tol) || PID Paper=122.000, Ours=125.750 ( +3.1%)
+  CV-all     | Paper= 1.083  | ValidSeeds(n=2)= 3.369+/-1.011 (CI [ -5.717, 12.456]) | Diff=+2.286 (+211.1%) | Diagnostic || PID Paper= 1.117, Ours= 0.818 (-26.7%)
+
+================================================================================
+PART 1B: SECONDARY REFERENCE SEPARATION (PRETRAINED REPO 3.22M & OUR 3.22M)
+================================================================================
+  NONE     | RepoPretrained(3.22M): Succ=100.0%, Rise=0.253/0.614/0.803, Settle=1.594/1.580/2.704, CV=0.638 || Seed0(2M): Succ= 96.0%, CV=4.214 || Seed3(2M): Succ= 76.0%, CV=2.748
+  LIGHT    | RepoPretrained(3.22M): Succ=100.0%, Rise=0.201/0.657/0.654, Settle=1.652/1.699/2.521, CV=0.779 || Seed0(2M): Succ= 97.0%, CV=4.202 || Seed3(2M): Succ= 76.0%, CV=2.786
+  MODERATE | RepoPretrained(3.22M): Succ=100.0%, Rise=0.185/0.861/0.557, Settle=2.000/2.117/3.747, CV=0.823 || Seed0(2M): Succ= 91.0%, CV=4.065 || Seed3(2M): Succ= 71.0%, CV=2.661
+  SEVERE   | RepoPretrained(3.22M): Succ= 97.0%, Rise=0.148/1.492/0.350, Settle=2.237/2.449/6.083, CV=0.886 || Seed0(2M): Succ= 79.0%, CV=4.085 || Seed3(2M): Succ= 66.0%, CV=2.654
+
+================================================================================
+PART 2: 3 PERTURBATION FAMILIES x {NONE, MODERATE} - ALL 5 CNN POLICIES vs PID
+Rule: Failures kept in 5-seed Success Rate; Durations & CV over successful runs
+================================================================================
+
+=== SWEEP: NOISE | TURBULENCE: NONE ===
+  noise_0.0x     | 5-CNN Succ= 34.4%+/-47.6 (95%CI [-24.7, 93.5], seeds=[96.0, 0.0, 0.0, 76.0, 0.0]) | ValidSeed(n=2) SettleAll= 4.01s+/-0.13 (Settle r/p/v=2.35/2.31/3.47s; Pooled N=172 eps:  4.02s), Rise(r/p/v)=1.22/0.50/1.02s, CV=3.48+/-1.04 || PID: Succ=100.0%, SettleAll= 2.53s (r/p/v=2.02/1.29/2.20s), Rise(r/p/v)=1.34/0.23/1.02s, CV=0.28
+  noise_0.5x     | 5-CNN Succ= 35.2%+/-48.5 (95%CI [-25.0, 95.4], seeds=[95.0, 0.0, 0.0, 81.0, 0.0]) | ValidSeed(n=2) SettleAll= 4.12s+/-0.11 (Settle r/p/v=2.61/2.25/3.38s; Pooled N=176 eps:  4.12s), Rise(r/p/v)=1.26/0.49/1.02s, CV=3.65+/-0.83 || PID: Succ=100.0%, SettleAll= 2.53s (r/p/v=2.02/1.30/2.20s), Rise(r/p/v)=1.34/0.23/1.01s, CV=2.56
+  noise_1.0x     | 5-CNN Succ= 35.4%+/-48.7 (95%CI [-25.1, 95.9], seeds=[95.0, 0.0, 0.0, 82.0, 0.0]) | ValidSeed(n=2) SettleAll= 4.19s+/-0.10 (Settle r/p/v=2.52/2.32/3.40s; Pooled N=177 eps:  4.19s), Rise(r/p/v)=1.30/0.50/1.07s, CV=4.01+/-0.44 || PID: Succ=100.0%, SettleAll= 2.53s (r/p/v=2.02/1.30/2.20s), Rise(r/p/v)=1.34/0.23/1.01s, CV=5.01
+  noise_2.0x     | 5-CNN Succ= 36.4%+/-49.9 (95%CI [-25.6, 98.4], seeds=[95.0, 0.0, 0.0, 87.0, 0.0]) | ValidSeed(n=2) SettleAll= 4.14s+/-0.02 (Settle r/p/v=2.59/2.38/3.27s; Pooled N=182 eps:  4.14s), Rise(r/p/v)=1.36/0.50/1.09s, CV=4.97+/-0.41 || PID: Succ=100.0%, SettleAll= 2.55s (r/p/v=2.04/1.31/2.20s), Rise(r/p/v)=1.35/0.23/0.99s, CV=10.07
+
+=== SWEEP: NOISE | TURBULENCE: MODERATE ===
+  noise_0.0x     | 5-CNN Succ= 32.4%+/-44.9 (95%CI [-23.4, 88.2], seeds=[91.0, 0.0, 0.0, 71.0, 0.0]) | ValidSeed(n=2) SettleAll= 5.88s+/-0.34 (Settle r/p/v=2.81/3.29/5.19s; Pooled N=162 eps:  5.85s), Rise(r/p/v)=0.87/0.78/0.87s, CV=3.36+/-0.99 || PID: Succ= 93.0%, SettleAll= 3.38s (r/p/v=2.13/1.67/2.92s), Rise(r/p/v)=0.84/0.41/0.74s, CV=0.70
+  noise_0.5x     | 5-CNN Succ= 32.2%+/-44.6 (95%CI [-23.2, 87.6], seeds=[90.0, 0.0, 0.0, 71.0, 0.0]) | ValidSeed(n=2) SettleAll= 5.82s+/-0.45 (Settle r/p/v=2.89/3.23/5.20s; Pooled N=161 eps:  5.79s), Rise(r/p/v)=0.93/0.77/0.81s, CV=3.53+/-0.77 || PID: Succ= 93.0%, SettleAll= 3.39s (r/p/v=2.13/1.68/2.94s), Rise(r/p/v)=0.84/0.41/0.73s, CV=2.82
+  noise_1.0x     | 5-CNN Succ= 32.2%+/-44.6 (95%CI [-23.2, 87.6], seeds=[90.0, 0.0, 0.0, 71.0, 0.0]) | ValidSeed(n=2) SettleAll= 5.85s+/-0.22 (Settle r/p/v=3.01/3.26/4.99s; Pooled N=161 eps:  5.83s), Rise(r/p/v)=0.91/0.75/0.86s, CV=3.93+/-0.36 || PID: Succ= 93.0%, SettleAll= 3.40s (r/p/v=2.13/1.68/2.95s), Rise(r/p/v)=0.84/0.40/0.72s, CV=5.30
+  noise_2.0x     | 5-CNN Succ= 34.6%+/-47.5 (95%CI [-24.4, 93.6], seeds=[91.0, 0.0, 0.0, 82.0, 0.0]) | ValidSeed(n=2) SettleAll= 5.79s+/-0.17 (Settle r/p/v=2.91/3.27/4.98s; Pooled N=173 eps:  5.78s), Rise(r/p/v)=0.87/0.75/0.76s, CV=4.87+/-0.43 || PID: Succ= 92.0%, SettleAll= 3.29s (r/p/v=2.13/1.64/2.94s), Rise(r/p/v)=0.87/0.38/0.69s, CV=10.03
+
+=== SWEEP: DELAY | TURBULENCE: NONE ===
+  delay_0steps   | 5-CNN Succ= 34.4%+/-47.6 (95%CI [-24.7, 93.5], seeds=[96.0, 0.0, 0.0, 76.0, 0.0]) | ValidSeed(n=2) SettleAll= 4.01s+/-0.13 (Settle r/p/v=2.35/2.31/3.47s; Pooled N=172 eps:  4.02s), Rise(r/p/v)=1.22/0.50/1.02s, CV=3.48+/-1.04 || PID: Succ=100.0%, SettleAll= 2.53s (r/p/v=2.02/1.29/2.20s), Rise(r/p/v)=1.34/0.23/1.02s, CV=0.28
+  delay_2steps   | 5-CNN Succ= 28.8%+/-41.7 (95%CI [-22.9, 80.5], seeds=[91.0, 0.0, 0.0, 53.0, 0.0]) | ValidSeed(n=2) SettleAll= 4.09s+/-0.04 (Settle r/p/v=2.63/2.49/3.28s; Pooled N=144 eps:  4.08s), Rise(r/p/v)=1.04/0.51/1.00s, CV=2.50+/-0.47 || PID: Succ=100.0%, SettleAll= 2.56s (r/p/v=2.03/1.32/2.22s), Rise(r/p/v)=1.29/0.21/0.99s, CV=1.22
+  delay_5steps   | 5-CNN Succ= 12.2%+/-23.1 (95%CI [-16.4, 40.8], seeds=[53.0, 0.0, 0.0, 8.0, 0.0]) | ValidSeed(n=2) SettleAll= 5.47s+/-1.26 (Settle r/p/v=4.56/3.40/2.37s; Pooled N=61 eps:  4.82s), Rise(r/p/v)=0.85/0.55/1.23s, CV=1.76+/-0.14 || PID: Succ=100.0%, SettleAll= 2.77s (r/p/v=2.21/1.51/2.31s), Rise(r/p/v)=1.10/0.22/1.02s, CV=2.00
+  delay_10steps  | 5-CNN Succ=  0.2%+/- 0.4 (95%CI [ -0.4,  0.8], seeds=[1.0, 0.0, 0.0, 0.0, 0.0]) | ValidSeed(n=1) SettleAll= 4.37s+/-0.00 (Settle r/p/v=4.37/2.65/1.18s; Pooled N=1 eps:  4.37s), Rise(r/p/v)=0.79/0.59/0.57s, CV=1.53+/-0.00 || PID: Succ= 18.0%, SettleAll= 3.95s (r/p/v=3.94/1.94/2.03s), Rise(r/p/v)=0.97/0.28/1.24s, CV=1.67
+
+=== SWEEP: DELAY | TURBULENCE: MODERATE ===
+  delay_0steps   | 5-CNN Succ= 32.4%+/-44.9 (95%CI [-23.4, 88.2], seeds=[91.0, 0.0, 0.0, 71.0, 0.0]) | ValidSeed(n=2) SettleAll= 5.88s+/-0.34 (Settle r/p/v=2.81/3.29/5.19s; Pooled N=162 eps:  5.85s), Rise(r/p/v)=0.87/0.78/0.87s, CV=3.36+/-0.99 || PID: Succ= 93.0%, SettleAll= 3.38s (r/p/v=2.13/1.67/2.92s), Rise(r/p/v)=0.84/0.41/0.74s, CV=0.70
+  delay_2steps   | 5-CNN Succ= 23.6%+/-34.7 (95%CI [-19.5, 66.7], seeds=[77.0, 0.0, 0.0, 41.0, 0.0]) | ValidSeed(n=2) SettleAll= 5.32s+/-0.10 (Settle r/p/v=3.22/3.05/4.31s; Pooled N=118 eps:  5.34s), Rise(r/p/v)=0.87/0.71/0.85s, CV=2.45+/-0.43 || PID: Succ= 92.0%, SettleAll= 3.33s (r/p/v=2.16/1.72/3.01s), Rise(r/p/v)=0.81/0.38/0.70s, CV=1.42
+  delay_5steps   | 5-CNN Succ= 10.2%+/-18.2 (95%CI [-12.4, 32.8], seeds=[42.0, 0.0, 0.0, 9.0, 0.0]) | ValidSeed(n=2) SettleAll= 6.62s+/-2.20 (Settle r/p/v=5.35/4.14/2.94s; Pooled N=51 eps:  5.62s), Rise(r/p/v)=0.64/0.58/1.12s, CV=1.76+/-0.19 || PID: Succ= 91.0%, SettleAll= 3.66s (r/p/v=2.45/2.06/3.17s), Rise(r/p/v)=0.67/0.39/0.75s, CV=2.18
+  delay_10steps  | 5-CNN Succ=  0.2%+/- 0.4 (95%CI [ -0.4,  0.8], seeds=[1.0, 0.0, 0.0, 0.0, 0.0]) | ValidSeed(n=1) SettleAll= 4.40s+/-0.00 (Settle r/p/v=4.40/3.82/4.18s; Pooled N=1 eps:  4.40s), Rise(r/p/v)=0.68/0.49/0.23s, CV=1.53+/-0.00 || PID: Succ=  9.0%, SettleAll= 4.44s (r/p/v=3.53/2.44/2.44s), Rise(r/p/v)=0.54/0.33/0.73s, CV=2.10
+
+=== SWEEP: AERO | TURBULENCE: NONE ===
+  aero_0pct      | 5-CNN Succ= 34.4%+/-47.6 (95%CI [-24.7, 93.5], seeds=[96.0, 0.0, 0.0, 76.0, 0.0]) | ValidSeed(n=2) SettleAll= 4.01s+/-0.13 (Settle r/p/v=2.35/2.31/3.47s; Pooled N=172 eps:  4.02s), Rise(r/p/v)=1.22/0.50/1.02s, CV=3.48+/-1.04 || PID: Succ=100.0%, SettleAll= 2.53s (r/p/v=2.02/1.29/2.20s), Rise(r/p/v)=1.34/0.23/1.02s, CV=0.28
+  aero_10pct     | 5-CNN Succ= 33.8%+/-46.8 (95%CI [-24.3, 91.9], seeds=[94.0, 0.0, 0.0, 75.0, 0.0]) | ValidSeed(n=2) SettleAll= 4.07s+/-0.09 (Settle r/p/v=2.39/2.33/3.46s; Pooled N=169 eps:  4.06s), Rise(r/p/v)=1.21/0.50/1.08s, CV=3.49+/-1.06 || PID: Succ=100.0%, SettleAll= 2.53s (r/p/v=2.01/1.29/2.20s), Rise(r/p/v)=1.35/0.23/1.01s, CV=0.29
+  aero_20pct     | 5-CNN Succ= 32.4%+/-45.3 (95%CI [-23.9, 88.7], seeds=[94.0, 0.0, 0.0, 68.0, 0.0]) | ValidSeed(n=2) SettleAll= 4.19s+/-0.06 (Settle r/p/v=2.46/2.46/3.49s; Pooled N=162 eps:  4.19s), Rise(r/p/v)=1.19/0.49/1.03s, CV=3.52+/-1.00 || PID: Succ=100.0%, SettleAll= 2.57s (r/p/v=2.03/1.30/2.24s), Rise(r/p/v)=1.33/0.23/1.03s, CV=0.29
+  aero_30pct     | 5-CNN Succ= 30.2%+/-42.8 (95%CI [-22.9, 83.3], seeds=[91.0, 0.0, 0.0, 60.0, 0.0]) | ValidSeed(n=2) SettleAll= 4.23s+/-0.06 (Settle r/p/v=2.50/2.49/3.45s; Pooled N=151 eps:  4.22s), Rise(r/p/v)=1.20/0.50/1.04s, CV=3.54+/-1.00 || PID: Succ=100.0%, SettleAll= 2.67s (r/p/v=2.07/1.31/2.30s), Rise(r/p/v)=1.31/0.24/1.05s, CV=0.30
+
+=== SWEEP: AERO | TURBULENCE: MODERATE ===
+  aero_0pct      | 5-CNN Succ= 32.4%+/-44.9 (95%CI [-23.4, 88.2], seeds=[91.0, 0.0, 0.0, 71.0, 0.0]) | ValidSeed(n=2) SettleAll= 5.88s+/-0.34 (Settle r/p/v=2.81/3.29/5.19s; Pooled N=162 eps:  5.85s), Rise(r/p/v)=0.87/0.78/0.87s, CV=3.36+/-0.99 || PID: Succ= 93.0%, SettleAll= 3.38s (r/p/v=2.13/1.67/2.92s), Rise(r/p/v)=0.84/0.41/0.74s, CV=0.70
+  aero_10pct     | 5-CNN Succ= 30.8%+/-43.2 (95%CI [-22.8, 84.4], seeds=[90.0, 0.0, 0.0, 64.0, 0.0]) | ValidSeed(n=2) SettleAll= 5.66s+/-0.45 (Settle r/p/v=2.88/3.33/4.99s; Pooled N=154 eps:  5.61s), Rise(r/p/v)=0.84/0.78/0.82s, CV=3.40+/-0.96 || PID: Succ= 95.0%, SettleAll= 3.48s (r/p/v=2.23/1.81/3.02s), Rise(r/p/v)=0.81/0.43/0.75s, CV=0.71
+  aero_20pct     | 5-CNN Succ= 27.4%+/-38.7 (95%CI [-20.7, 75.5], seeds=[82.0, 0.0, 0.0, 55.0, 0.0]) | ValidSeed(n=2) SettleAll= 5.41s+/-0.57 (Settle r/p/v=2.85/3.29/4.75s; Pooled N=137 eps:  5.33s), Rise(r/p/v)=0.95/0.73/0.81s, CV=3.47+/-0.93 || PID: Succ= 95.0%, SettleAll= 3.60s (r/p/v=2.36/1.87/3.09s), Rise(r/p/v)=0.82/0.41/0.72s, CV=0.72
+  aero_30pct     | 5-CNN Succ= 27.4%+/-38.4 (95%CI [-20.3, 75.1], seeds=[80.0, 0.0, 0.0, 57.0, 0.0]) | ValidSeed(n=2) SettleAll= 5.26s+/-0.18 (Settle r/p/v=2.87/3.14/4.50s; Pooled N=137 eps:  5.24s), Rise(r/p/v)=0.88/0.65/0.94s, CV=3.55+/-0.92 || PID: Succ= 93.0%, SettleAll= 3.53s (r/p/v=2.41/1.87/3.06s), Rise(r/p/v)=0.83/0.43/0.77s, CV=0.73
