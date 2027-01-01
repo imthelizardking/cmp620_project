@@ -1,79 +1,38 @@
-# Reproduction & Robustness Analysis of Deep RL Attitude Control for Fixed-Wing UAVs
+# Reproduction and Robustness Analysis of Deep RL Attitude Control for Fixed-Wing UAVs
 
-Course project repository reproducing **Bøhn et al. (2019)**, *"Deep Reinforcement Learning Attitude Control of Fixed-Wing UAVs Using Proximal Policy Optimization"* (ICUAS 2019), and extending the benchmark across three out-of-distribution robustness axes.
+CMP620 Reinforcement Learning final project reproducing Bohn, Coates, Moe, and Johansen (ICUAS 2019), "Deep Reinforcement Learning Attitude Control of Fixed-Wing UAVs Using Proximal Policy Optimization", and extending it across a paired 168-run multi-seed robustness suite.
 
----
+- Paper: https://ieeexplore.ieee.org/document/8780183
+- Upstream Simulators: PyFly (21f5b5c), fixed-wing-gym, and custom stable-baselines (ece376f)
 
-## 1. Project Overview
+## 1. Summary of Key Findings
+1. 5-Seed Table III Reproduction (2.0M Steps, num_envs=6): Two seeds converge (cnn_seed_0: 96.0% calm / 97.0% light success; cnn_seed_3: 76.0%), whereas three seeds (1, 2, 4) stall at 0.0% joint success due to flying-wing pitch-channel local minima (34.4% +/- 47.6% 5-seed calm mean vs. 100.0% PID).
+2. 3.22M-Step Continuation Ablation: Extending cnn_seed_0 to 3.22M steps reduces roll rise time (1.159s -> 0.568s) and roll settling time (1.954s -> 1.675s), while control variation remains elevated (4.072 s^-1) and cnn_seed_1 remains pitch-locked (0.0%).
+3. 168-Run Robustness Suite (None & Moderate Dryden Wind):
+   - Sensor Noise (0.0x, 0.5x, 1.0x, 2.0x; 1x = 1 deg att, 0.5 m/s Va, 2 deg/s rate): 5-step 1D-CNN filtering limits actuator chatter to 4.97 s^-1 under 2.0x noise, whereas PID rises 36-fold to 10.07 s^-1.
+   - Actuator Transport Delay (0, 2, 5, 10 steps = 0, 20, 50, 100 ms): 50 ms latency reduces 5-CNN success to 12.2% (10.2% moderate) while PID maintains 100.0% (91.0% moderate).
+   - Aerodynamic Uncertainty (0%, +-10%, +-20%, +-30% across 29 coefficients): Gradual CNN degradation (34.4% -> 30.2% calm; Seed 0: 96% -> 91%) vs. 100.0% PID.
 
-1. **Table III Reproduction (5 Random Seeds):** Trains five independent PPO2 `CnnMlpPolicy` controllers (`cnn_seed_0` - `cnn_seed_4`) for 2,000,000 timesteps with adaptive curriculum scheduling in the 6-DOF `PyFly` Skywalker X8 simulator, evaluated across 100-scenario test sets under **None**, **Light**, **Moderate**, and **Severe** Dryden wind turbulence.
-2. **Checkpoint Audit Finding:** Inspection of the authors' released `cnn_controller/model.pkl` revealed that the reference checkpoint was trained for **3,218,320 timesteps** (+60.9% beyond the 2,000,000 budget reported in the paper), explaining its lower stochastic actuator control variation (0.638 s^-1 vs. 4.214 s^-1 at 2.0M steps).
-3. **3-Axis Robustness Extension:** Evaluates PID, the authors' 3.22M-step pretrained CNN, and our 5 trained CNN seeds across:
-   - **Measurement Noise:** Zero-mean Gaussian sensor noise scaled across 0.0x, 0.5x, 1.0x, 2.0x, 3.0x.
-   - **Actuation / Transport Delay:** Multi-step FIFO action delay across 0, 1, 2, 3, 4 control steps (dt = 0.01 s).
-   - **Aerodynamic Plant Mismatch:** Parametric perturbation of mass, inertia, and aerodynamic coefficients across -20%, -10%, 0%, +10%, +20%.
+## 2. Package Layout
+- verify.py : Quick Verification Component (< 2 min): verifies cached Table III & robustness metrics and executes live 6-DoF step-response rollouts (results/plots/verify_rollout_comparison.pdf).
+- src/ & scripts/ : Reproduction, 3.22M ablation, 168-run robustness, ODE stiffness guard, and plotting scripts.
+- models/ : Trained PPO-CNN weights and VecNormalize statistics (cnn_seed_0..4 and 322m ablations).
+- data/ : Official 100-scenario Dryden wind test sets (none, light, moderate, severe).
+- results/ : final_protocol_tables.txt, cached .npy outputs (results/cached_npy/), logs, and vector PDF figures.
+- requirements.txt & environment/ : Pinned Python 3.7.12, TensorFlow 1.15.0, Gym 0.17.3, SciPy, and environment builder.
 
----
+## 3. Environment Setup & Running Quick Verification (< 2 Minutes)
+    bash environment/setup_env.sh
+    conda activate fw37_cnn
+    python verify.py
 
-## 2. Repository Structure
+Expected verify.py output and tolerance: exact reproduction of cached Table III / robustness summary statistics (0.0 deviation) and live 6-DoF rollout plots within +-1e-5 floating-point tolerance on x86_64 CPU.
 
-```text
-cmp620_project/
-├── environment/
-│   ├── setup_env.sh               # Rebuilds Python 3.7 + TF 1.15 + custom forks
-│   ├── requirements_fw37_cnn.txt  # Exact pinned package lockfile
-│   └── upstream_commits.txt       # Upstream commit hashes for pyfly / gym / sb
-├── patches/
-│   ├── train_rl_controller.py     # Patched trainer (VecNormalize + curriculum resume)
-│   ├── fixed_wing_config.json     # Exact Skywalker X8 environment configuration
-│   └── *.patch                    # Upstream compatibility & seeding fixes
-├── scripts/
-│   ├── 01_eval_baselines.py       # Evaluates PID & pretrained CNN across 4 wind levels
-│   ├── 02_train_cnn_seeds.sh      # Resumable 2M-step PPO2 CNN multi-seed trainer
-│   ├── 03_eval_reproduction.py    # Computes Table III metrics (mean +/- std across seeds)
-│   ├── 04_run_robustness.py       # Runs cached 3-axis robustness sweeps (none & moderate wind)
-│   ├── 05_make_plots.py           # Generates learning curves & 95% CI degradation PDFs
-│   └── robustness_wrappers.py     # Gym wrappers for sensor noise, delay, and aero shifts
-├── models/
-│   └── cnn_seed_*/                # Saved PPO2 weights, VecNormalize stats, & curriculum state
-├── results/
-│   ├── logs/                      # Training logs and Table III evaluation summaries
-│   ├── plots/                     # Publication-ready vector PDFs and PNGs
-│   └── SYNC_STATUS.txt            # Latest pipeline sync timestamp & cache progress
-└── sync_to_repo.sh                # Non-intrusive sync from live workspace to Git repo
-```
+## 4. Reproducing Full Training & 168-Run Sweeps
+    python scripts/01_eval_baselines.py
+    bash scripts/02_train_cnn_seeds.sh 0 1 2 3 4
+    python scripts/07_final_protocol_tables.py
+    python scripts/08_make_protocol_plots.py
 
----
-
-## 3. Preliminary Table III Reproduction (`cnn_seed_0` @ 2.0M Steps)
-
-| Dryden Turbulence | Paper CNN (Best Seed) | Repo Pretrained CNN (3.22M) | Ours (`cnn_seed_0`, 2.0M) | Roll / Pitch Settle Time (Ours vs. Paper) |
-| :--- | :---: | :---: | :---: | :---: |
-| **None** | 100.0% | 100.0% | **96.0%** | `1.95s / 1.73s` vs. `1.58s / 1.66s` |
-| **Light** | 100.0% | 100.0% | **97.0%** | `2.03s / 1.85s` vs. `1.68s / 2.74s` |
-| **Moderate** | 98.0% | 100.0% | **91.0%** | `2.15s / 2.25s` vs. `2.17s / 2.44s` |
-| **Severe** | 92.0% | 97.0% | **79.0%** | `2.47s / 2.72s` vs. `2.90s / 7.05s` |
-
----
-
-## 4. Reproducing From Scratch
-
-```bash
-# 1. Build environment & apply patches
-bash environment/setup_env.sh
-conda activate fw37_cnn
-cd ~/rlproject/fixed-wing-gym/gym_fixed_wing/examples
-
-# 2. Evaluate PID and Pretrained CNN baselines
-python scripts/01_eval_baselines.py
-
-# 3. Train all 5 CNN seeds (2,000,000 steps each; auto-resumes from checkpoints)
-bash scripts/02_train_cnn_seeds.sh 0 1 2 3 4
-
-# 4. Evaluate Table III reproduction metrics across all completed seeds
-python scripts/03_eval_reproduction.py
-
-# 5. Run 3-axis robustness sweeps & generate figures
-MPLBACKEND=Agg python scripts/04_run_robustness.py
-MPLBACKEND=Agg python scripts/05_make_plots.py
-```
+## 5. AI Use Statement
+In accordance with the CMP620 course policy on AI tools, large language models (Claude and Gemini) were used for software debugging assistance (diagnosing SciPy solve_ivp stiffness handling and structuring modular Gym wrappers), verification script packaging, and English language editing. All reinforcement learning training runs, 168-run robustness simulations, numerical metrics, tables, plots, and scientific analyses were generated directly by executing the submitted code in the PyFly simulator and verified by the author.
