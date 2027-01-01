@@ -138,6 +138,56 @@ def run_live_rollouts():
     plt.close(fig)
     print('  [SAVED VISUAL ROLLOUT]', out_pdf)
 
+    # 3) Side-by-side animated attitude/horizon rollout clip (Visual RL requirement)
+    from matplotlib.animation import FuncAnimation, PillowWriter
+    fig_a, axes_a = plt.subplots(1, 2, figsize=(9.6, 4.4))
+    frames_idx = list(range(0, min(len(rl_n["roll"]), len(pid_n["roll"]), 400), 5)) + list(range(0, min(len(rl_d["roll"]), len(pid_d["roll"]), 400), 5))
+    n_split = len(list(range(0, min(len(rl_n["roll"]), len(pid_n["roll"]), 400), 5)))
+
+    def draw_wing(ax, roll_deg, pitch_deg, elev_deg, tgt_r, tgt_p, title_txt, color):
+        ax.clear()
+        ax.set_xlim(-1.4, 1.4); ax.set_ylim(-40, 40)
+        ax.axhspan(-40, 0, color="#e8eef5", alpha=0.6)
+        ax.axhline(tgt_p, color="green", ls="--", lw=1.2, label="Target Pitch")
+        r_rad = np.radians(roll_deg)
+        tr_rad = np.radians(tgt_r)
+        ax.plot([-1.0*np.cos(tr_rad), 1.0*np.cos(tr_rad)],
+                [tgt_p - 22*np.sin(tr_rad), tgt_p + 22*np.sin(tr_rad)],
+                color="green", ls=":", lw=1.5, label="Target Roll")
+        wx = [-1.05*np.cos(r_rad), 1.05*np.cos(r_rad)]
+        wy = [pitch_deg - 22*np.sin(r_rad), pitch_deg + 22*np.sin(r_rad)]
+        ax.plot(wx, wy, color=color, lw=5, solid_capstyle="round", label="Skywalker X8 Wing")
+        ax.scatter([0], [pitch_deg], color="k", s=45, zorder=5)
+        ax.bar([1.22], [elev_deg], width=0.14, bottom=0, color="#d95f02", alpha=0.85)
+        ax.text(1.22, -36, "Elevon", ha="center", fontsize=7)
+        ax.set_title(title_txt, fontsize=9, fontweight="bold")
+        ax.set_ylabel("Pitch / Deflection (deg)", fontsize=8)
+        ax.set_xticks([])
+        ax.grid(True, alpha=0.25)
+
+    def update(frame_i):
+        k = frames_idx[frame_i]
+        if frame_i < n_split:
+            mode = "Regime A: 2.0x Sensor Noise (t={:.2f}s) | Notice PID Elevon Chatter".format(k*0.01)
+            rr, rp, re = rl_n["roll"][k], rl_n["pitch"][k], rl_n["elev"][k]
+            pr, pp, pe = pid_n["roll"][k], pid_n["pitch"][k], pid_n["elev"][k]
+        else:
+            mode = "Regime B: 50 ms Transport Delay (t={:.2f}s) | Notice RL Phase Oscillation".format(k*0.01)
+            rr, rp, re = rl_d["roll"][k], rl_d["pitch"][k], rl_d["elev"][k]
+            pr, pp, pe = pid_d["roll"][k], pid_d["pitch"][k], pid_d["elev"][k]
+        tr, tp = np.degrees(scen["target"]["roll"]), np.degrees(scen["target"]["pitch"])
+        draw_wing(axes_a[0], rr, rp, re, tr, tp, "PPO-CNN (Seed 0) | r={:+.1f}d, p={:+.1f}d".format(rr, rp), "C0")
+        draw_wing(axes_a[1], pr, pp, pe, tr, tp, "Classical PID | r={:+.1f}d, p={:+.1f}d".format(pr, pp), "C1")
+        fig_a.suptitle(mode, fontsize=10, fontweight="bold")
+        return axes_a
+
+    anim = FuncAnimation(fig_a, update, frames=len(frames_idx), interval=50)
+    out_gif = os.path.join(REPO_DIR, "results", "plots", "verify_flight_animation.gif")
+    anim.save(out_gif, writer=PillowWriter(fps=16))
+    plt.close(fig_a)
+    print("  [SAVED ANIMATED FLIGHT CLIP]", out_gif)
+
+
 if __name__ == '__main__':
     t0 = time.time()
     verify_cached_tables()
